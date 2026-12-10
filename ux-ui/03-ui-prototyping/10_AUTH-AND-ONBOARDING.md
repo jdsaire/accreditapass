@@ -1,7 +1,7 @@
 # 10 — Auth and Onboarding
 
 **Status:** Final — approved and injected at v11, 16 Aug 2026. Second file of Run 4D, the design addendum dossier.
-**Authority:** `P-PROTOTYPE_FIFA_Run4-Scope-PATCH_v1.md` §4 (login, onboarding, the public landing
+**Authority:** `P-PROTOTYPE_Run4-Scope-PATCH_v1.md` §4 (login, onboarding, the public landing
 view; the two-record decision), §2 (R1, R4 — the reversals this file grounds).
 **Relationship to the frozen gate files.** This file does not edit `05_SCREENS.md`. It supersedes
 §6.1's "gates nothing" boundary, §6.3's exclusion list, and §6.5's closing "everything is reachable
@@ -23,7 +23,7 @@ core sentence — *"a login form that implies an account system it does not have
 interface"* — is **not** reversed and governs every screen in this file. The patch states the same
 constraint in its own words: the gate must never imply real security, since none exists.
 
-What changes is *what the simulation simulates*. v9 built a form that validated input and then said
+What changes is *what the simulation simulates*. v9 built a form that verified input and then said
 sign-in was not implemented. That was exactly to spec, and direct use confirmed it reads as broken:
 arriving at a personal access record with no who-are-you moment breaks the mental model. So the
 form becomes a working simulated session — openly labelled as simulated, with fake published
@@ -258,8 +258,8 @@ serve the first without pretending not to be a demonstration.
 1. **What this is**, in two or three sentences: a media-accreditation companion for journalists
    covering the 2026 World Cup, showing what has changed about their access and why, before they
    discover it by being refused. The concept's own promise, in the concept's own language.
-2. **That it is a demonstration** — a portfolio project with simulated data, not a FIFA product and
-   not affiliated with FIFA. This carries `09_DESIGN-ADDENDUM.md` §1's inspired-by disclosure onto
+2. **That it is a demonstration** — a portfolio project with simulated data, not an official tournament product and
+   not affiliated with any governing body. This carries `09_DESIGN-ADDENDUM.md` §1's inspired-by disclosure onto
    the app's own front door, where it does the most work.
 3. **Two entry points, equally weighted**: sign in with a demo account, and browse the public
    surfaces (Matches, Help) without one.

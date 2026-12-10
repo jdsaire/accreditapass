@@ -137,8 +137,8 @@
     "landing.title": "Saiba o que mudou no seu acesso antes de lhe ser recusado",
     "landing.lede": "Um companheiro para jornalistas que cobrem o Mundial de 2026. Mostra o que a sua acreditação permite neste momento, o que mudou nela e o motivo associado a cada alteração — para que fique sabendo por esta tela e não por ser barrado à entrada.",
     "landing.cta": "Reservar instalação de partida",
-    "landing.disclosureStrong": "Isto é uma demonstração de portfólio, não um produto da FIFA.",
-    "landing.disclosureBody": "Não tem qualquer afiliação, aval ou ligação à FIFA. Todos os registros, titulares e decisões são simulados. O calendário de jogos é real; nada mais o é.",
+    "landing.disclosureStrong": "Isto é uma demonstração de portfólio, não um produto oficial do torneio.",
+    "landing.disclosureBody": "Não tem qualquer afiliação, aval ou ligação a nenhum órgão dirigente do torneio. Todos os registros, titulares e decisões são simulados. O calendário de jogos é real; nada mais o é.",
     "landing.signedOutStrong": "A sua sessão foi terminada.",
     "landing.signedOutBody": "A sessão simulada terminou. Voltar a entrar, com qualquer um dos titulares, inicia uma nova.",
     "signIn.title": "Entrar",
@@ -342,7 +342,7 @@
     "help.contact.officerBody": "— para qualquer questão sobre cotas, alocação ou qual dos seus colegas ocupa cada lugar.",
     "help.contact.centreStrong": "O centro de acreditação da cidade-sede",
     "help.contact.centreBody": "— para uma credencial que não é lida, um passe perdido ou uma discrepância numa barreira.",
-    "help.contact.fifaStrong": "FIFA Event Media Operations",
+    "help.contact.fifaStrong": "Tournament Media Operations",
     "help.contact.fifaBody": "— para uma decisão que acredite ter sido registrada contra a pessoa errada ou o jogo errado.",
     "help.contact.mocked": "As vias de contato são descritas aqui em termos gerais. Esta versão da aplicação é uma demonstração e não inclui contatos reais nem integrações."
   }

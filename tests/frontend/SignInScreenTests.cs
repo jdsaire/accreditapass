@@ -331,7 +331,7 @@ public class SignInScreenTests
     [Fact]
     public void ThereIsNoInertNotImplementedResultPanelAnyMore()
     {
-        // v9's submission validated and then said sign-in was not implemented.
+        // v9's submission checked input and then said sign-in was not implemented.
         // It is implemented now, and the confirmation is being on the record.
         using var context = NewContext();
 

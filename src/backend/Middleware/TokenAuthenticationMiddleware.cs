@@ -9,7 +9,7 @@ namespace FifaPressApp.Api.Middleware;
 /// document in this repository says so in the same words.</b> What actually
 /// happens below is a string comparison against a value that is written in
 /// plain text in <c>appsettings.json</c>, committed to a public repository,
-/// printed in <c>backend/02_API-REFERENCE.md</c>, and shipped to the browser
+/// printed in <c>docs/backend/02_API-REFERENCE.md</c>, and shipped to the browser
 /// inside the frontend's own configuration file. There is no user, no
 /// credential store, no issuer, no signature, no expiry, and no revocation.
 /// Anyone who can read this repository can pass this check.

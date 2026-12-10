@@ -156,7 +156,7 @@ Every colour token in §2.1 is computed against its correct WCAG 2.2 threshold (
 | **ForeseeableBadge** | 4.2 — a change that has not landed yet | New, small — wraps a `ChangeRow` to distinguish CH-7's conditional wording from a landed change | Gate 2 §4.2 C14, CH-7 |
 | **StaleIndicator** | 4.3 — CH-8, appears on any surface reading cached data | New, uses `--color-stale-text` (§2.1), carries its own timestamp per CH-8 | Gate 2 §4.4 |
 | **MatchCard** | Supports 4.2 (fixture dependency) | Reuse of `EventCard`'s read-only presentation directly — name, date, location map one-to-one onto match name, date, venue; no new fields needed | `EventCard.razor`, unchanged |
-| **RequestAccessForm** | Supports 4.1 (initiates a change) | Reuse of `EventCard`'s validated-input pattern (`OnNameInput`-style handlers, inline `role="alert"` errors), renamed from `Registration.razor`'s existing form fields per Gate 2 §4.1's rename | `Registration.razor`, `EventCard.razor` validation pattern |
+| **RequestAccessForm** | Supports 4.1 (initiates a change) | Reuse of `EventCard`'s verified-input pattern (`OnNameInput`-style handlers, inline `role="alert"` errors), renamed from `Registration.razor`'s existing form fields per Gate 2 §4.1's rename | `Registration.razor`, `EventCard.razor` validation pattern |
 | **ThemeTrigger** | Not interaction-specific — cross-cutting | New, per §3.2 | This gate |
 | **GateCheckResult** | 4.3 — C17 | New. Explicitly a *displayed outcome only* — no assumption about which system supplies it, per `06_HANDOFF.md` rec 4 carried in Gate 2 §4.4 | Gate 2 §4.4 |
 

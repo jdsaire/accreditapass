@@ -1,6 +1,6 @@
 # Heuristic Evaluation
 
-*(Assessed under the app's original name, EventEase — since renamed to the FIFA Press App /
+*(Assessed under the app's original name, EventEase — since renamed to the AccreditaPass /
 `src/FifaPressApp/` in v7. Preserved as historical record.)*
 
 EventEase assessed against Jakob Nielsen's ten usability heuristics — the most widely used
@@ -131,7 +131,7 @@ events side by side.
 **Fails.**
 
 Fifty events, presented as one flat list in fixed order, with no search, no filter, no sort, and no
-paging (**UX-MAJ-08**). There is no fast path to a known event — only scrolling.
+paging (**UX-MAJ-08**). There is no quick path to a known event — only scrolling.
 
 For keyboard users the position is worse than slow. With every card rendering three inputs and two
 links, reaching the last event means passing roughly 250 focusable elements, and there is no skip

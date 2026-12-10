@@ -16,5 +16,3 @@ Holds pieces of the app meant to be reused across more than one screen — as op
 - **`LocaleProvider.razor`** — sits at the top of every page (from `Layout/MainLayout.razor`) and cascades the active language as a value every other component below it can read. It also owns the one piece of interop the language needs: applying `document.documentElement.lang` and remembering the choice, for the same reason `AppearanceControl` owns its own persistence.
 
 A component here has no web address of its own and can't be visited directly; that one-line difference is the whole reason `Pages/` and `Components/` are separate folders.
-
-For how `EventCard` works — its fields, and how editing one updates the underlying data automatically — see [`learning-mode/01-Building-the-Foundation.md`](../../../learning-mode/01-architecture-foundation/01-Building-the-Foundation.md#meet-the-building-block-the-eventcard-component). For the two-layer disclosure and why some components had to stop caching a string, see [`learning-mode/03-addendum-implementation/`](../../../learning-mode/03-addendum-implementation/).

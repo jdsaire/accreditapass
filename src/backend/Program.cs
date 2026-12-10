@@ -8,7 +8,7 @@
 // WHAT THIS IS NOT. There is no database, no ORM, and no persistence beyond
 // the lifetime of this process. There is no real authentication — the token
 // check added later in this file is a fixed string comparison and every
-// document in backend/ says so plainly. That is not an oversight to be fixed
+// document in docs/backend/ says so plainly. That is not an oversight to be fixed
 // later; it is the honest scope of a foundational demonstration, and claiming
 // otherwise would be the one dishonesty this project has refused throughout.
 
@@ -90,7 +90,7 @@ var app = builder.Build();
 // handles them, in the same shape, so nothing goes unrecorded — but the
 // single-choke-point property a logger usually has is not true here. That is a
 // genuine trade-off of the specified order, not a defect in the code, and it is
-// written up in backend/03_MIDDLEWARE-PIPELINE.md rather than papered over.
+// written up in docs/backend/03_MIDDLEWARE-PIPELINE.md rather than papered over.
 
 // CORS runs ahead of all three. A browser's preflight OPTIONS request carries
 // no token by design, so it has to be answered before the token check would

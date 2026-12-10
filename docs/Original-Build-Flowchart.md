@@ -19,7 +19,7 @@ Instead, this file has **one flowchart per Activity gate**, matching the three-g
 | 2 | Activity 2 — Debug & Optimize | Where validation, routing-error handling, and list-rendering optimization slot into Diagram 1's flow |
 | 3 | Activity 3 — Expansion | Registration Form validation flow, Session Tracker state, Attendance Tracker state (two separate objects) |
 
-Each diagram stays under roughly a dozen nodes. Where a box would otherwise need a nested decision tree (e.g., full form-field-level validation), it's collapsed into a single "Validate input" node — the *point* of check is shown, not every branch inside it. Line-level detail belongs in `docs/grading-criteria.md` once code exists, not here.
+Each diagram stays under roughly a dozen nodes. Where a box would otherwise need a nested decision tree (e.g., full form-field-level checks), it's collapsed into a single "Validate input" node — the *point* of check is shown, not every branch inside it. Line-level detail lives in the source files once code exists, not here.
 
 ---
 
@@ -46,7 +46,7 @@ flowchart TD
 
 **Notes:**
 - `EventCard` is the one reusable component this Activity produces — used inside `Loop`, not duplicated per page.
-- Two-way binding is shown as a single terminal step per page (`DetailsBind` / `RegBind`); Activity 1 only needs binding to *work*, not be validated yet — that's Activity 2.
+- Two-way binding is shown as a single terminal step per page (`DetailsBind` / `RegBind`); Activity 1 only needs binding to *work*, not be checked yet — that's Activity 2.
 - Routing here is "happy path only" — no invalid-path handling drawn, since that's explicitly an Activity 2 concern.
 
 ---

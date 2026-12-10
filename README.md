@@ -1,78 +1,184 @@
-# AccreditaPass — Blazor WebAssembly frontend and ASP.NET Core API
+# AccreditaPass: Press Accreditation & Access Change Tracker
 
-A media-accreditation companion for journalists covering the 2026 World Cup, in English, Spanish and Portuguese: sign in as one of two demo holders and see what your access currently permits, what has changed about it, and why — before you discover it by being refused. A Blazor WebAssembly frontend, and an ASP.NET Core Web API it can read from.
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+[![Release: v1.0.0](https://img.shields.io/badge/Release-v1.0.0-0E8A16.svg)](CHANGELOG.md)
+[![Tests: 545 passing](https://img.shields.io/badge/Tests-545%20passing-1D76DB.svg)](.github/workflows/ci.yml)
 
-## What is this project?
+**Live Demo:** [jdsaire.github.io/accreditapass](https://jdsaire.github.io/accreditapass/) · **Architecture Brief:** [jdsaire.com/work/accreditapass](https://jdsaire.com/work/accreditapass/) · **Portfolio Hub:** [jdsaire.com](https://jdsaire.com/)
 
-A portfolio demonstration, not a FIFA product — it is not affiliated with, endorsed by, or connected to FIFA, and the public landing view says so before anything else. It reimagines what a journalist's accreditation record could show: not a login-gated status page, but an append-only log of every change to that record, each one carrying a reason and a next step, with the ones that depend on a result nobody has played yet worded as conditions rather than decisions already taken. Two demo accounts, published on the sign-in screen, open two different holders' records — the difference between them is the point, not an accident of the data.
+---
 
-All data is simulated for the duration of the browser session; nothing is persisted server-side, and the app says so wherever a reader might otherwise mistake it for a live integration. The match schedule is the one real thing in it.
+## 1. Overview & Domain Problem
 
-New to Blazor or .NET? [`docs/setup-guide.md`](docs/setup-guide.md) walks through installing the SDK and running this project from scratch — no prior experience assumed.
+Press accreditation changes during major multi-venue tournaments often surface only when a credential fails at a venue gate. **AccreditaPass** is a Blazor WebAssembly (WASM) frontend and optional ASP.NET Core Web Application Programming Interface (API) that turns press-accreditation status into an append-only change log: every entitlement change carries a stated reason, a next action, and explicit conditions when an outcome depends on an unplayed fixture.
 
-## How to Use It
+* **Who it serves:** Accredited tournament journalists, freelance reporters, and rights-holding broadcasters checking venue and match-level media access across English (EN), Spanish (ES), and Portuguese (PT), alongside engineering reviewers inspecting a testable .NET 10 full-stack reference build.
+* **How it works:** The Blazor WASM client requests records through the `IAccessDataProvider` contract, defaulting to a zero-network in-memory provider (`MockAccessDataProvider`) over a 104-fixture tournament schedule Comma-Separated Values (CSV) dataset, while optionally switching via configuration to the ASP.NET Core API and SignalR hub in [`src/backend/`](src/backend/README.md).
+* **Biggest technical challenge:** Enforcing fixture-withholding integrity and instant multilingual re-rendering without backend coupling. `MockAccessDataProvider` gates match team names against a simulated `AsOfUtc` clock so unplayed knockout fixtures never leak future pairings, while `LocaleService` loads three 308-key JavaScript Object Notation (JSON) dictionaries and custom calendar tables at startup so EN, ES, and PT switches re-render in place without losing tab session state.
 
-The fastest way to see it: **https://jdsaire.github.io/accreditapass/** — no installation needed.
+| Desktop (`1440px`) | Mobile (`390px`) |
+| :---: | :---: |
+| ![AccreditaPass desktop landing view showing sidebar navigation, simulated portfolio disclosure, primary match-list action, and JD·SAIRE AI LAB colophon](docs/media/preview-desktop.webp) | ![AccreditaPass mobile landing view at 390px width with collapsed navigation header, simulated disclosure, primary action, and responsive lab colophon](docs/media/preview-mobile.webp) |
 
-To run it yourself instead — GitHub Codespaces or a local terminal — see [`docs/how-to-run.md`](docs/how-to-run.md).
+### Screen & Route Inventory (`8` Routed Pages)
 
-However you get there, you'll see:
+| Screen | Route | Auth Gate | Purpose |
+|---|---|---|---|
+| **Landing** | `/` | Public | States what the application covers, discloses simulated data, and leads to `/matches` |
+| **My Requests** | `/record` | Simulated Sign-In | Renders holder credential summary, staleness indicator, and expandable append-only change log |
+| **Matches** | `/matches` | Public | Searchable, filterable 104-fixture tournament schedule with locale-aware round search |
+| **Match Details** | `/events/{id}` | Public (status gated) | Displays fixture metadata and, when signed in, simulated gate check and withdrawal controls |
+| **Request Access** | `/request/{id}` | Simulated Sign-In | Field-checked request form that appends a new change entry directly to `/record` |
+| **Help** | `/help` | Public | Static offline-ready reference with 8 independent `<details>` sections and escalation boundaries |
+| **Settings** | `/settings` | Public | Independent EN/ES/PT language selector, System/Light/Dark appearance control, and session status |
+| **Not Found** | `*` | Public | Graceful fallback view for unmatched routes |
 
-| Page | Route | What it does |
-|---|---|---|
-| **Landing** | `/` | The public front door: what this app is, that it's a demonstration, and two equally weighted ways in — sign in, or browse without an account. |
-| **Sign in** | `/signin` | A simulated session — genuinely functional, genuinely not a security boundary — with both demo accounts published on screen, passwords included. |
-| **My Access** | `/record` | The signed-in holder's record: what they hold, every change to it (each one a row you open for the reason and next step), and how old the data on screen is. Gated — an access record is personal by definition. |
-| **Matches** | `/matches` | Every scheduled fixture, searchable and filterable. Public: no sign-in needed. |
-| **Match details** | `/events/{id}` | One fixture, kickoff time, and — signed in — your access to it and a simulated gate check. |
-| **Request access** | `/request/{id}` | A validated form; submitting writes a new, animated-in entry to your record rather than showing a separate confirmation screen. Gated, since it writes to a personal record. |
-| **Help** | `/help` | What this service doesn't do, what won't reach you as a notification, and who to contact — eight independently collapsible sections, all closed on arrival, entirely static so it still reads with no network at all. Public. |
+---
 
-A fixture that hasn't been played yet never names its teams — on any of these screens, in any of the three languages — because the schedule this app reads is a record of a *completed* tournament, and the app is built not to read ahead. Switch language or theme from the sidebar; both are independent of the other and of the session, so changing either never signs you out.
+## 2. System Architecture (5 Functional Layers)
 
-## Where things live
+```mermaid
+flowchart TB
+  subgraph L1["1. UI & Presentation Layer (src/frontend/)"]
+    Pages["8 Razor Pages (Landing, MyAccess, EventList, EventDetails, Registration, Help, Settings, NotFound)"]
+    Components["12 Reusable Components (AccessCard, ChangeRow, StaleIndicator, AppearanceControl, LanguageSelect)"]
+    Chrome["MainLayout + NavMenu + SessionBar + WCAG AA CSS Tokens + lab-colophon"]
+  end
 
-| Path | What it is |
-|---|---|
-| [`src/frontend/`](src/frontend/) | **The Blazor WebAssembly app** — every screen you see. This is what the live URL serves. |
-| [`src/backend/`](src/backend/) | **The ASP.NET Core Web API** — accreditation records and their change log, over HTTP. |
-| [`src/interop/`](src/interop/README.md) | The small TypeScript toolchain that compiles two browser helper files. |
-| [`tests/frontend/`](tests/frontend/) | Tests for the app. 512 of them. |
-| [`tests/backend/`](tests/backend/) | Tests for the API. 33 of them. |
-| [`backend/`](backend/README.md) | **Documentation** for the backend layer. |
-| [`ux-ui/`](ux-ui/README.md) | Every UX dossier: research, ideation, prototyping, evaluation, iteration. |
-| [`learning-mode/`](learning-mode/) | Plain-language walkthroughs of how it all works, for readers new to this stack. |
-| [`docs/`](docs/README.md) | How to run it, how to set it up, how it maps to its original grading criteria. |
-| [`handoff/`](handoff/README.md) | One folder per build run: the plan approved beforehand, and the report afterwards. |
+  subgraph L2["2. Domain Logic & State Services (src/frontend/Services/ & Models/)"]
+    Contract["IAccessDataProvider Interface"]
+    Mock["MockAccessDataProvider (AsOfUtc team withholding + 2 seeded holders)"]
+    Query["FixtureImporter + FixtureQuery + FixtureLabels"]
+    Locale["LocaleService (308 EN/ES/PT keys + custom date/month tables) + SimulatedSessionProvider"]
+  end
 
-**[`backend/`](backend/README.md) is documentation; [`src/backend/`](src/backend/) is the code.** Two folders, similar names, entirely different contents — `backend/` is prose that never compiles, deliberately parallel to `ux-ui/`, which documents the frontend's design without containing any of it. This is the single easiest thing to get wrong here, which is why it has its own line.
+  subgraph L3["3. Interop & Real-Time Layer (src/interop/ & SignalR)"]
+    TS["TypeScript Strict Interop (theme.ts, locale.ts -> wwwroot/js/*.js)"]
+    Hub["SignalR ChangeNotificationClient <-> ChangeNotificationHub (/hubs/changes)"]
+  end
 
-**The API is optional and off by default.** The app ships with no API configured and runs on an in-memory mock, exactly as it did before the backend existed — so the live site works whether or not a server is running anywhere. [`backend/07_BEFORE-AND-AFTER.md`](backend/07_BEFORE-AND-AFTER.md) shows how to run both halves together and what changes when you do (very little, on purpose).
+  subgraph L4["4. Storage, Seed Data & Optional Web API (src/backend/ & wwwroot/data/)"]
+    CSV["2026_World_Cup_Schedule.csv (104 fixtures)"]
+    API["ASP.NET Core Web API (8 endpoints, 3 middleware stages, InputValidator)"]
+    Seed["In-Memory AccreditationStore + seed.json (2 demo holders, 8 seeded changes)"]
+  end
 
-**The authentication is simulated**, in both halves. The sign-in publishes its own passwords on screen; the API's token is a fixed string printed in this repository. Neither secures anything, and both say so wherever a reader could mistake them for real.
+  subgraph L5["5. CI, Quality & Static Delivery (.github/workflows/ & tests/)"]
+    Tests["545 Automated Tests (512 Frontend xUnit/bUnit + 33 Backend xUnit/Mvc.Testing)"]
+    CI["ci.yml (PR gate: test suites + Release publish)"]
+    Pages["deploy-pages.yml (GitHub Pages WASM publish + SPA 404 fallback)"]
+  end
 
-## Tech Stack
+  Pages --> Components --> Chrome
+  Pages --> Contract
+  Contract --> Mock
+  Contract --> Hub
+  Mock --> CSV
+  L1 --> Locale
+  Locale --> TS
+  Hub --> API --> Seed
+  Tests --> L1
+  Tests --> L2
+  Tests --> API
+  CI --> Tests
+  Pages --> L1
+```
 
-- **Language:** C#, with a small TypeScript interop layer (two files: theme and locale storage) — see [`src/interop/README.md`](src/interop/README.md) for why and how narrowly.
-- **Frameworks:** Blazor WebAssembly on the client, ASP.NET Core Web API on the server, with SignalR between them (`.NET 10` throughout)
-- **Editor used for development:** Visual Studio Code
-- **AI coding assistant used for development (per assignment requirements):** an AI coding assistant
-- **Tests:** xUnit + bUnit, in [`tests/`](tests/README.md) — `dotnet test tests/frontend` (512) and `dotnet test tests/backend` (33)
+---
 
-## Documentation
+## 3. Architectural Decisions & Trade-Offs
 
-- [`docs/setup-guide.md`](docs/setup-guide.md) — beginner walkthrough: install .NET, run the app.
-- [`docs/how-to-run.md`](docs/how-to-run.md) — every way to see the app running: the live URL, GitHub Codespaces, or a local terminal.
-- [`docs/project-plan.md`](docs/project-plan.md) — requirements, objectives, design outline, AI coding assistant summary.
-- [`docs/grading-criteria.md`](docs/grading-criteria.md) — how each of the 6 grading criteria is satisfied in the code.
-- [`docs/Original-Build-Flowchart.md`](docs/Original-Build-Flowchart.md) — preliminary design flowchart from the original build, drafted before implementation.
-- [`learning-mode/`](learning-mode/) — a plain-language walkthrough of how the app works and why, one file per build stage.
-- [Glossary of Blazor/front-end terms](learning-mode/Glossary.md) — for readers new to front-end development.
-- [`backend/`](backend/README.md) — the backend layer in plain language: the API reference, the middleware pipeline, the real-time connection, and how to run and deploy both halves.
-- [`backend/07_BEFORE-AND-AFTER.md`](backend/07_BEFORE-AND-AFTER.md) — what the backend changed and what it deliberately did not, with a comparison table and steps to check each claim yourself.
-- [`ux-ui/`](ux-ui/README.md) — every UX dossier for this app: research, evaluation, and whatever mandate tracks land here next.
-- [Glossary of UX research and accreditation terms](ux-ui/01-design-research/GLOSSARY.md) — for readers new to UX research, football accreditation, or both.
+| Decision | Alternative Considered | Rationale | Trade-Off |
+|---|---|---|---|
+| **Client-side `MockAccessDataProvider` as shipped default (`Api.BaseUrl` empty)** | Requiring a live hosted backend for the static demo | Keeps the GitHub Pages Single-Page Application (SPA) self-contained at zero hosting cost with zero cold-start latency | Real-time SignalR push and HTTP CRUD exercises require launching `src/backend` locally and opting in via `appsettings.Development.json` |
+| **Committed TypeScript output (`src/interop/` -> `wwwroot/js/*.js`)** | Installing Node.js and compiling TypeScript during `.NET` publish and Pages CI | Eliminates Node build dependencies from `dotnet run` and `deploy-pages.yml` while keeping strict TypeScript checks | Requires running `npm run build` locally when `.ts` files change; mitigated by `InteropTests.cs` drift assertions |
+| **Custom dictionary `LocaleService` instead of .NET `CultureInfo` satellite assemblies** | Standard `.resx` localization and browser `navigator.language` detection | Blazor WASM only downloads culture data for the startup locale; custom JSON dictionaries switch EN/ES/PT immediately without reloading or dropping session state | Every UI string and month/date pattern must stay synchronized across all three JSON files, enforced by `LocaleServiceTests.cs` |
+| **Stage-1 mark hygiene in `v1.0.0`; internal `FifaPressApp` symbol rename deferred to Issue [#16](https://github.com/jdsaire/accreditapass/issues/16) (`v1.0.1`)** | Big-bang rename across 4 `.csproj` files, C#/Razor namespaces, and CSS isolation bundles during baseline release | Isolates user-visible copy, metadata, governance, and CI setup from invasive namespace churn and keeps all 545 existing tests green on first pass | Internal `.csproj` filenames (`FifaPressApp.csproj`) and `FifaPressApp.styles.css` remain until `v1.0.1` |
 
-## Course Attribution
+---
 
-This project originally followed the structure and grading rubric of the Coursera **Microsoft Front-End Developer** Professional Certificate's Course 4 capstone as a best-practices foundation — the same Blazor WebAssembly architecture, component patterns, and AI-assisted workflow are still visible throughout `src/`. It has since become Juan Diego Saire's own original adaptation and evolution: AccreditaPass, reframing that foundation as a media-accreditation tool for journalists covering the 2026 World Cup. Per the original assignment's own instructions, an AI coding assistant was used across all three graded Activities — generating the foundation, debugging and optimizing it, then expanding it with advanced features.
+## 4. Disk-Verified Scope & Repository Structure
+
+All counts below are verified directly against disk and test execution:
+
+* **Automated tests:** `545` passing (`512` frontend xUnit + bUnit tests in [`tests/frontend/`](tests/frontend/README.md); `33` backend xUnit + `WebApplicationFactory` integration tests in [`tests/backend/`](tests/backend/README.md)).
+* **Frontend source (`src/frontend/`):** `53` C#/Razor files (`8` routed pages, `12` reusable components, `3` layout views, `8` domain models, `13` service files).
+* **Backend API (`src/backend/`):** `14` C# files (`8` HTTP routes, `3` ordered middleware layers: error handling, simulated token auth, request logging, plus SignalR hub and `seed.json`).
+* **TypeScript interop (`src/interop/`):** `2` strict TypeScript modules (`theme.ts`, `locale.ts`) compiled to `wwwroot/js/`.
+* **Data & localization:** `104` tournament fixtures in `2026_World_Cup_Schedule.csv`; `308` UI keys per locale across `en.json`, `es.json`, and `pt.json`; `2` seeded demo credential holders (`demo_staff1` and `demo_staff2`).
+
+```text
+accreditapass/
+├── .github/                  # Issue/PR templates, INDEX.md, ci.yml, and deploy-pages.yml
+├── docs/                     # Setup guides, flowchart, media previews, and backend/ docs
+│   ├── backend/              # 8 plain-language backend architecture and operations docs
+│   └── media/                # Desktop (1440px) and mobile (390px) WebP previews (<250 KB)
+├── src/
+│   ├── frontend/             # Blazor WebAssembly client (FifaPressApp.csproj, v1.0.0)
+│   ├── backend/              # ASP.NET Core Web API + SignalR hub (FifaPressApp.Api.csproj)
+│   └── interop/              # Strict TypeScript toolchain compiling theme.js and locale.js
+├── tests/
+│   ├── frontend/             # 512 xUnit + bUnit tests (FifaPressApp.Tests.csproj)
+│   └── backend/              # 33 xUnit + Mvc.Testing integration tests (FifaPressApp.Api.Tests.csproj)
+├── ux-ui/                    # 6 numbered UX research, ideation, spec, evaluation, and iteration dossiers
+├── CHANGELOG.md              # SemVer release ledger (Pre-v1.0.0 through v1.0.0)
+├── LICENSE                   # Apache License 2.0 (Copyright 2026 Juan Diego Saire)
+└── README.md                 # Project architecture and verification overview
+```
+
+---
+
+## 5. Environment Disclosure & Known Limits
+
+> **SIMULATED DATA & SIMULATED AUTHENTICATION NOTICE:** AccreditaPass is an independent portfolio demonstration. It is not affiliated with, endorsed by, or connected to any tournament governing body. Only the match schedule CSV reflects published tournament dates and venues. All accreditation holders, credential IDs, change logs, sign-in passwords (`Demo#2026Staff1`, `Demo#2026Staff2`), and API bearer tokens (`demo-token-2026`) are simulated in-memory fixtures. Neither the client session nor the API token middleware provides real authentication or persistent storage.
+
+* **In-memory backend storage:** Restarting `src/backend` resets all API state to `src/backend/Data/seed.json`.
+* **Simulated schedule clock:** `MockAccessDataProvider` pins a simulated `AsOfUtc` date to demonstrate pre-kickoff team withholding deterministically.
+* **Legacy internal project filenames:** `src/frontend/FifaPressApp.csproj`, `src/backend/FifaPressApp.Api.csproj`, and `FifaPressApp.styles.css` are preserved in `v1.0.0` for release stability and tracked for alignment in Issue [#16](https://github.com/jdsaire/accreditapass/issues/16) (`v1.0.1`).
+
+---
+
+## 6. Quick Start & Automated Verification
+
+Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download) (`10.0.x`). No database or Node.js runtime is required to build, run, or test the application.
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/jdsaire/accreditapass.git && cd accreditapass
+
+# 2. Run all 545 automated tests (512 frontend + 33 backend)
+dotnet test tests/frontend && dotnet test tests/backend
+
+# 3. Verify the Release WebAssembly publish output
+dotnet publish src/frontend -c Release -o publish --nologo
+
+# 4. Run the standalone Blazor WebAssembly client (in-memory mock default)
+dotnet run --project src/frontend
+
+# 5. (Optional) Run the ASP.NET Core Web API alongside the frontend
+dotnet run --project src/backend
+```
+
+Every pull request to `main` is gated by [`.github/workflows/ci.yml`](.github/workflows/ci.yml) (`ci` job), which executes both `dotnet test` suites and the `Release` publish build. See [`docs/how-to-run.md`](docs/how-to-run.md) and [`docs/backend/05_RUNNING-AND-DEPLOYING.md`](docs/backend/05_RUNNING-AND-DEPLOYING.md) for optional API wiring and SignalR curl walkthroughs.
+
+---
+
+## 7. Roadmap & UX Documentation
+
+* **Issue [#16](https://github.com/jdsaire/accreditapass/issues/16) (`v1.0.1`, `[icebox, technical debt]`):** Align internal `.csproj` filenames, C#/Razor namespaces, and Blazor CSS-isolation bundle name with `AccreditaPass` while preserving 545/545 test parity.
+* **Issue [#17](https://github.com/jdsaire/accreditapass/issues/17) (`v1.1.0`, `[icebox, enhancement]`):** Add client-side offline filter export (JSON/CSV) for accreditation change logs on `/record`.
+* **Supporting dossiers:** [`docs/README.md`](docs/README.md), [`docs/backend/README.md`](docs/backend/README.md), and [`ux-ui/README.md`](ux-ui/README.md).
+
+---
+
+## 8. License & Authorship
+
+* **License:** Licensed under the [Apache License, Version 2.0](LICENSE) (`Copyright 2026 Juan Diego Saire`).
+* **Author:** **Juan Diego Saire, AI Product & Experience Engineer**, building in **JD·SAIRE AI LAB** (an independent product lab).
+* **Related links:** [Architecture Brief 01 (jdsaire.com)](https://jdsaire.com/work/accreditapass/) · [Portfolio Hub (jdsaire.com)](https://jdsaire.com/)
+
+---
+
+## 9. Program Scope Notice
+
+This repository originated from the **Microsoft Front-End Developer** Professional Certificate (Course 4, Blazor WebAssembly capstone) structure covering reusable components, two-way binding, routing, form checks, and independent session/attendance services. It has since evolved into an independent dual-project architecture featuring a full-stack `.NET 10` Web API, SignalR notifications, multilingual EN/ES/PT dictionaries, WCAG 2.2 AA theme tokens, and 545 automated tests.

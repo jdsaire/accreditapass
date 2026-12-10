@@ -23,7 +23,7 @@ Filled first, as the method requires. One segment only: mixing Amina and Tomás 
 | J3 | Keep filing after her team is eliminated, because her editor still wants tournament coverage | `05_ARTIFACTS.md` §1.1 |
 | J4 | Commit travel and money on a decision she can defend to her editor | `05_ARTIFACTS.md` §1.1 (budget booked before access confirmed) |
 | J5 | Know what her credential permits before she is standing in front of someone enforcing it | Run 2 theme T3 |
-| J6 | Re-plan fast when the tournament changes shape around her | Run 1 D5 #17; Run 2 theme T2 |
+| J6 | Re-plan quick when the tournament changes shape around her | Run 1 D5 #17; Run 2 theme T2 |
 
 ### 1.2 Pains
 
@@ -76,13 +76,13 @@ Filled first, as the method requires. One segment only: mixing Amina and Tomás 
 | Every transition emits before it takes effect | P-c, P-d |
 | Mandatory reason field on every negative or changed state | P-b, P-e |
 | Mandatory next-step field, even when the next step is "nothing, and here is why" | P-b, P-k |
-| The wait itself is given a state and an owner ("in vetting; FIFA is not deciding this") | P-a, P-k |
+| The wait itself is given a state and an owner ("in vetting; the governing body is not deciding this") | P-a, P-k |
 | One event stream, two consumers — holder and gate | P-g |
 | Two-token meaning stated at the moment of approval | P-f |
 | Last-known state readable offline | P-h |
 | Visa class checked against itinerary shape and flagged when known | P-l |
 | Change notice timed to arrive before money is committed where the trigger is predictable | P-i |
-| MA key hand-off instrumented so undistributed keys are visible to FIFA | P-j *(partial — visibility only)* |
+| MA key hand-off instrumented so undistributed keys are visible to the governing body | P-j *(partial — visibility only)* |
 
 ### 2.3 Gain creators → gains answered
 
@@ -103,7 +103,7 @@ Named rather than quietly dropped.
 |---|---|---|
 | P-l, the visa denial itself | Consular decision; boundary row "visas and entry permits" | **Partially relieved** — the incompatibility is flagged, the denial is untouched |
 | P-j, the federation's actual pace | Boundary row "replacing the MA relationship" | **Partially relieved** — visibility, not control. Her key does not arrive faster |
-| P-b at the vetting stage | National authorities give no reason to FIFA either; boundary row "security vetting outcomes" | **Unrelieved** — the platform can only say who is deciding and that it is not FIFA |
+| P-b at the vetting stage | National authorities give no reason to the governing body either; boundary row "security vetting outcomes" | **Unrelieved** — the platform can only say who is deciding and that it is not the governing body |
 | Quota size itself | Boundary row "quota size and allocation politics" | **Unrelieved by design** |
 | P-i, the sunk cost | Money is spent before any system can know the outcome | **Unrelieved** — warning shortens exposure, it does not remove it |
 
@@ -117,7 +117,7 @@ Named rather than quietly dropped.
 
 **Where the gaps are.** Every unrelieved pain in §2.4 sits on the far side of a scope-boundary row. This is the expected result and not a defect of the canvas — Run 1's most severe pains are legal and diplomatic, and the platform was explicitly forbidden from presenting itself as their solution.
 
-**Are the gaps in scope to close?** No. Four of five are boundary rows and closing them would require authority FIFA does not hold. The fifth, sunk cost, is a timing problem no notification fully solves. The honest position is that this canvas relieves the pains caused by *not being told*, and leaves untouched the pains caused by the decisions themselves. That distinction is the concept's actual scope, and Gate 5 must not blur it.
+**Are the gaps in scope to close?** No. Four of five are boundary rows and closing them would require authority the governing body does not hold. The fifth, sunk cost, is a timing problem no notification fully solves. The honest position is that this canvas relieves the pains caused by *not being told*, and leaves untouched the pains caused by the decisions themselves. That distinction is the concept's actual scope, and Gate 5 must not blur it.
 
 **One thing the canvas exposed that the brief did not.** G5 — a forwardable record she can show an editor — appears nowhere in Run 1 or Run 2. It is tagged `[ASSUMPTION]` and carried forward as such. It is the only gain in this canvas with no evidence behind it.
 
@@ -135,7 +135,7 @@ IDs are permanent and persist through every later gate.
 | **ID-02** | We assume that accreditation can be re-modelled as a live state object with an append-only change log, rather than a record written once at approval. | **R3** | P-c, S1, S2 | `[SOURCED]` — `06_DESIGN-BRIEF.md` §1 |
 | **ID-03** | We assume that a state change can be made to reach the venue access list as reliably as it reaches the holder's phone, and that this is an organisational problem rather than an impossible one. | **R3** | P-g, S4 | `[SOURCED]` — P05 |
 | **ID-04** | We assume that message volume can be scoped by track without the well-served tracks being under-informed and the unserved tracks being spammed — that Principle 3 is implementable and not just a stated intention. | **R3** | P-k, W5's veto | `[SOURCED]` — `04_ANALYSIS.md` T1 disconfirming case |
-| **ID-05** | We assume that a reason can be attached to every negative state at a granularity that is useful to Amina without exposing FIFA's internal decision record or MA politics. | **R3** | P-b, G3 | `[SOURCED]` — Q7 item design, `02_INSTRUMENTS.md` |
+| **ID-05** | We assume that a reason can be attached to every negative state at a granularity that is useful to Amina without exposing the governing body's internal decision record or MA politics. | **R3** | P-b, G3 | `[SOURCED]` — Q7 item design, `02_INSTRUMENTS.md` |
 | **ID-06** | We assume that elimination is a predictable trigger — that the system knows a knockout result will change quota entitlements and can warn before the recalculation lands, not after. | **R2** | P-c, P-i, G2 | `[SIMULATED]` — mechanism is `[INFERRED]` in Run 1 D5 #17 |
 | **ID-07** | We assume that a "nothing has happened yet" state, with an owner and an expected window, is experienced as information rather than as an empty screen. | **R2** | P-a, P-m, G1 | `[SIMULATED]` — P01, P03 |
 | **ID-08** | We assume that stating the two-token split at the moment of approval is enough to land it, where the same information in a PDF was not. | **R2** | P-f, J5 | `[ASSUMPTION]` — the novice-vs-persistent question is unresolved |
@@ -145,7 +145,7 @@ IDs are permanent and persist through every later gate.
 | **ID-12** | We assume that the official channel can be made faster than the journalist group chat, and that being first is what displaces the grapevine. | **R2** | P-e, G4 | `[SIMULATED]` — P01, P03 |
 | **ID-13** | We assume that messages can be tiered by consequence — interrupt now, tell her today, tell her before her next match — and that the tiering can be derived from the change type rather than configured by her. | **R2** | P-c, P-m | `[SOURCED]` — Q10 response spread |
 | **ID-14** | We assume that a next-step field can be populated for every terminal state, including the ones where the honest next step is "nothing you can do, and here is who decided." | **R2** | P-b, P-k, G3 | `[SOURCED]` — `06_DESIGN-BRIEF.md` §2, Principle 2 |
-| **ID-15** | We assume that instrumenting the MA key hand-off gives FIFA useful visibility even though it gives FIFA no control, and that visibility alone changes something. | **R2** | P-j | `[SOURCED]` — Run 1 recommendation 1 |
+| **ID-15** | We assume that instrumenting the MA key hand-off gives the governing body useful visibility even though it gives the governing body no control, and that visibility alone changes something. | **R2** | P-j | `[SOURCED]` — Run 1 recommendation 1 |
 | **ID-16** | We assume Amina wants a forwardable, timestamped record of a change to justify a cost or a re-plan to her editor. | **R1** | G5, J4 | `[ASSUMPTION]` — no supporting evidence in Run 1 or Run 2 |
 | **ID-17** | We assume that delivery timing should respect her local time and travel state, except where the consequence is imminent enough to override it. | **R1** | P-m, P-h | `[ASSUMPTION]` |
 | **ID-18** | We assume that when the platform's state and the gate's list disagree, an escalation route reachable from the barrier is better than sending her to find her editor. | **R1** | P-g, G6 | `[SIMULATED]` — P05's twenty minutes |

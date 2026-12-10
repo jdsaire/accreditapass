@@ -52,7 +52,7 @@ folder:
 ```
 npm install        # once, and only if you are changing the TypeScript
 npm run check      # type-check without emitting
-npm run build      # emit to ../FifaPressApp/wwwroot/js/
+npm run build      # emit to ../frontend/wwwroot/js/
 ```
 
 Then **commit the emitted `.js` alongside the `.ts`**. A change to one without

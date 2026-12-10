@@ -51,7 +51,7 @@ Per CH-6, the Silent class is published in Help — a person must be able to rea
 | Field | Content |
 |---|---|
 | **Interaction** | 4.1 — a change lands |
-| **Scenario grounding** | `05_ARTIFACTS.md` §3.2, the critical scenario: her team is eliminated, quota contracts, her quarter-final request silently fails. Blueprint stage 10 — the one stage FIFA both causes and fails to communicate |
+| **Scenario grounding** | `05_ARTIFACTS.md` §3.2, the critical scenario: her team is eliminated, quota contracts, her quarter-final request silently fails. Blueprint stage 10 — the one stage the governing body both causes and fails to communicate |
 | **Amina's goal served** | *Knowing where she stands, even when the answer is bad*; *a reason she can act on or learn from* (§2 Gains) |
 | **Would she actually do this?** | This is the single behaviour the empathy map records her doing badly today — *discovers changes by attempting an action and failing*. The task is that behaviour, performed successfully |
 | **Success** | She states what changed, why it changed, and what her remaining options are, without being told by the facilitator and without leaving My Access |
@@ -185,7 +185,7 @@ Every screen named in a flowchart above, for Gate 5 to specify. Gate 5 may add s
 | **Anything in bulk** | Tomás opens a single-record surface, finds no roster view, and keeps the spreadsheet — exactly as he said he would. v1 does not serve him and does not pretend to | v2. Needs a different permission model — one person reading many people's entitlements — which is a build in itself (Gate 2 §2.3) |
 | **Efficiency and flexibility paths** | The heuristic 7 gap from `03_UI-DECISIONS.md` §7 is resolved by declaring it out of scope, not by filling it. No shortcuts, no saved views, no power-user affordances. Amina is a reluctant user, not a frequent one — *uses the app because she has to, not because she likes it* | v2, and only if evaluation shows repeat-visit friction |
 | **Cancel or undo on a submitted request** | The heuristic 3 gap. Reversing a request is a write path, and CH-1 permits no second one — so this is a data-model question about whether withdrawal is itself a change written to the record, not a UI affordance to bolt on | Gate 6 entity model, then v2 |
-| **Explaining the silence before a first decision** | Blueprint stage 5 is the longest silence in the service and the concept explicitly does not fix it (`06_HANDOFF.md` §5). The app has nothing to say during vetting because FIFA has nothing to tell it | Not a product problem. Out of scope permanently |
+| **Explaining the silence before a first decision** | Blueprint stage 5 is the longest silence in the service and the concept explicitly does not fix it (`06_HANDOFF.md` §5). The app has nothing to say during vetting because the governing body has nothing to tell it | Not a product problem. Out of scope permanently |
 | **Anything about visas** | The tragic scenario stays unprevented. The one adjacent thing the platform could do — warn that single-entry and cross-border fixtures are incompatible — is a rules-engine feature, not a task | v2 at the earliest; the boundary row stands |
 | **Arbitrating a barrier disagreement** | Task 3 routes it to a human and stops. Until access list ownership is settled, arbitration would be a guess presented as an answer | Blocked on `06_HANDOFF.md` rec 4 |
 

@@ -1,5 +1,5 @@
 {
-  "_disclosure": "SIMULATED — NOT EVIDENCE. All participants and verbatims below are synthetic, authored against RUN1_EVIDENCE-BASE.md pain points per 01_RESEARCH-PLAN.md sample design. No real person, outlet, federation or FIFA staff member is represented.",
+  "_disclosure": "SIMULATED — NOT EVIDENCE. All participants and verbatims below are synthetic, authored against RUN1_EVIDENCE-BASE.md pain points per 01_RESEARCH-PLAN.md sample design. No real person, outlet, federation or the governing body staff member is represented.",
   "participants": [
     {
       "participant_id": "P01",
@@ -32,7 +32,7 @@
         "moment_carried": "matchday access denial, two-token confusion"
       },
       "responses": [
-        {"question": "Warm-up", "verbatim": "Nine years doing this now. First tournament I thought the accreditation card was basically a ticket to everything. Learned fast it isn't."},
+        {"question": "Warm-up", "verbatim": "Nine years doing this now. First tournament I thought the accreditation card was basically a ticket to everything. Learned quick it isn't."},
         {"question": "C1 - The application, start to finish", "verbatim": "This last one was actually smooth on paper — federation was organized, key came through in about three weeks. I read the guidelines this time, cover to cover, because I got burned before."},
         {"question": "C2 - A refusal", "verbatim": "Not this cycle, but 2018 I had a photographer on my crew rejected and there was nothing — no appeal, no contact, we just moved on without him. Still annoys me thinking about it."},
         {"question": "C3 - Access changing mid-tournament", "verbatim": "Nothing changed on the accreditation side for me this time. But my ticket requests, sure, those come and go depending on how popular the match is."},
@@ -75,7 +75,7 @@
       },
       "responses": [
         {"question": "Warm-up", "verbatim": "I coordinate accreditation for the whole crew — camera, sound, producers, on-air talent. Different process for us, goes through Media Partnerships, not the federation route."},
-        {"question": "C1 - The application, start to finish", "verbatim": "It's actually pretty well handled on our side. We've got a dedicated contact, things move fast, we get updates without having to chase. I know that's not everyone's experience."},
+        {"question": "C1 - The application, start to finish", "verbatim": "It's actually pretty well handled on our side. We've got a dedicated contact, things move quick, we get updates without having to chase. I know that's not everyone's experience."},
         {"question": "C2 - A refusal", "verbatim": "Not for us directly — I've heard about it happening to smaller outlets but our process barely touches that world."},
         {"question": "C3 - Access changing mid-tournament", "verbatim": "Sometimes a crew member's specific zone access shifts if we reassign who's covering what, but that's internal, that's us managing our own people, not the organiser doing anything to us."},
         {"question": "C4 - The gate", "verbatim": "Smooth, honestly. Big crew, but the process for us is well-oiled at this point."},
@@ -101,7 +101,7 @@
         {"question": "C4 - The gate", "verbatim": "Card and bib, standard. The complication is when your position assignment changes and the person at the gate hasn't been told — they're looking at a list that doesn't match what you were sent."},
         {"question": "C4 probe - specific moment", "verbatim": "Semi-final, I'd been moved from one end to the other maybe two hours before kickoff, got the notice on the app. Got to the gate, guy checking me in was working off a printed list from that morning. Had to call my editor, my editor had to call someone, twenty minutes standing there while kickoff's getting closer."},
         {"question": "C4 probe - phone or card", "verbatim": "That one was entirely an app problem colliding with a paper problem. The digital update existed, it just hadn't reached the ground."},
-        {"question": "C5 - What should have been said", "verbatim": "Not to me — to the gate staff. Whatever system updates my position needs to update theirs in real time, or at least fast enough that a two-hour-old change isn't still showing wrong at kickoff minus twenty."},
+        {"question": "C5 - What should have been said", "verbatim": "Not to me — to the gate staff. Whatever system updates my position needs to update theirs in real time, or at least quick enough that a two-hour-old change isn't still showing wrong at kickoff minus twenty."},
         {"question": "Closing", "verbatim": "One thing: make sure the people checking badges are looking at the same information I am. Doesn't matter how good my app looks if the barrier still runs on yesterday's list."}
       ]
     }

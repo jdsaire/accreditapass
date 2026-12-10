@@ -8,7 +8,7 @@
 
 ## 1. What this mandate can and cannot establish
 
-This mandate turns the Access Record concept into a buildable specification: information architecture, UI decisions, a bounded task set, screen specs, and a data model — none of it code. It can establish *what* Run 4B should build and *why*, traceably, from prior evidence and prior simulated work. It cannot establish that the concept is correct. No real journalist has seen a card sort, a screen, or a task. The premise itself — that a usable interval exists between an entitlement change and its first consequence — is untested and stays untested here (see §4). What this dossier produces is a defensible design position, not a validated one.
+This mandate turns the Access Record concept into a buildable specification: information architecture, UI decisions, a bounded task set, screen specs, and a data model — none of it code. It can establish *what* Run 4B should build and *why*, traceably, from prior evidence and prior simulated work. It cannot establish that the concept is correct. No real journalist has seen a card sort, a screen, or a task. The premise itself — that a usable interval exists between an entitlement change and its first consequence — is untested and stays untested here (see §4). What this dossier produces is a defensible design position, not a verified one.
 
 *(97 words)*
 
@@ -48,7 +48,7 @@ Documentation only; no remediation plan.
 
 ## 4. The premise-untested declaration
 
-Handoff recommendation 1 — test the premise before building the concept — cannot be executed. There are no real users available to establish whether a usable interval exists between an entitlement change and its first consequence (ID-01, `02-ideation/05_CONCEPT.md` §6 Q1). This dossier proceeds on that unvalidated premise, by declared constraint, not by oversight.
+Handoff recommendation 1 — test the premise before building the concept — cannot be executed. There are no real users available to establish whether a usable interval exists between an entitlement change and its first consequence (ID-01, `02-ideation/05_CONCEPT.md` §6 Q1). This dossier proceeds on that untested premise, by declared constraint, not by oversight.
 
 The cost is specific: every screen state, every notification-timing decision, and every task flow in Gates 4–5 is specified as if the window exists and is long enough to act on. If it does not, the Access Record is a better-explained failure rather than a prevented one, and no artifact in this mandate can detect that from where it sits. This is stated once here, properly, and once more in Gate 8. It is not restated as a hedge in every gate between.
 
@@ -70,7 +70,7 @@ Exact file-level detail is Gate 7's job; this is the boundary the later gates ar
 
 ## 6. The CSV reversal
 
-`P-Fifa-Repo-Kickoff.txt` rejected wiring `2026_World_Cup_Schedule.csv` into the app, and both prior mandates repeated the prohibition. What was rejected was the CSV as a *substitute for design work* — injecting real match data so a registration app would look like a World Cup product without solving anything for a journalist.
+`P-Repo-Kickoff.txt` rejected wiring `2026_World_Cup_Schedule.csv` into the app, and both prior mandates repeated the prohibition. What was rejected was the CSV as a *substitute for design work* — injecting real match data so a registration app would look like a World Cup product without solving anything for a journalist.
 
 What changed is not the judgment about shortcuts. It is that the concept now contains an interaction that structurally requires a schedule. Interaction 4.2 — a change becomes foreseeable — depends on knowing which fixture a person's entitlement depends on and when it resolves. That is exactly a schedule: date, matchup, phase, venue, city. The CSV enters at Gate 6 as the *dependency source* for a designed interaction, not as decoration standing in for design. A reader who finds the earlier prohibition without this paragraph would reasonably conclude the discipline slipped; it did not — the object the data serves changed.
 

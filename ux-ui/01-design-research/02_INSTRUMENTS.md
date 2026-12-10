@@ -1,7 +1,7 @@
 # 02 — INSTRUMENTS
 
 **Repo path:** `/Design Research/02_INSTRUMENTS.md`
-**Serves:** the Gate 1 goal — what a journalist needs to be told, and how fast, when access they thought was settled falls apart.
+**Serves:** the Gate 1 goal — what a journalist needs to be told, and how quick, when access they thought was settled falls apart.
 **Status:** These instruments were never administered to anyone. They are written as if for real fielding so that Gate 3 has a genuine instrument to generate data against, and so a reader can judge the quality of the questions independently of the fact that no one answered them.
 
 ---
@@ -21,7 +21,7 @@
 
 ## 2. Consent notice
 
-> This study is about how media accreditation is communicated to the people applying for it — what you were told, when, and whether it was enough to act on. It takes about 30 minutes for an interview, or 8 minutes for the survey. There are no right answers and nothing you say will affect any accreditation you hold or apply for; we are not FIFA, not a federation, and cannot influence any application. Interviews are recorded only so we can write them up accurately; recordings are deleted after transcription. Nothing you say will be published with your name, your employer's name, or any detail that would identify you — quotes appear under a code such as P01. You can skip any question, ask for the recording to stop, or withdraw entirely at any point up to publication, without giving a reason and without consequence. Taking part means you agree to these terms.
+> This study is about how media accreditation is communicated to the people applying for it — what you were told, when, and whether it was enough to act on. It takes about 30 minutes for an interview, or 8 minutes for the survey. There are no right answers and nothing you say will affect any accreditation you hold or apply for; we are not the governing body, not a federation, and cannot influence any application. Interviews are recorded only so we can write them up accurately; recordings are deleted after transcription. Nothing you say will be published with your name, your employer's name, or any detail that would identify you — quotes appear under a code such as P01. You can skip any question, ask for the recording to stop, or withdraw entirely at any point up to publication, without giving a reason and without consequence. Taking part means you agree to these terms.
 
 ---
 
@@ -40,7 +40,7 @@
 | Q7 | If you were refused, which of these would be enough for you? | (a) "Your application was not successful." · (b) "Not successful — your federation's quota was full." · (c) "Not successful — quota full; 14 applicants were ahead of you; places may reopen after the group stage." · (d) The full internal decision record | **H1** |
 | Q8 | Has your access ever changed after it had already been confirmed — a place reassigned, a match request refused, a quota altered mid-tournament? | Yes · No · Not sure | **H1** |
 | Q9 | The last time that happened, how did you find out? (select all) | An official message from the organiser · My federation told me · A colleague told me · I found out at the gate · I was never told officially · Hasn't happened to me | **H1** |
-| Q10 | If your access changes during a tournament, how soon should you be told? | Within minutes · Same day · Within 24 hours · Any time before my next match · It doesn't need to be fast, only clear | **H1** |
+| Q10 | If your access changes during a tournament, how soon should you be told? | Within minutes · Same day · Within 24 hours · Any time before my next match · It doesn't need to be quick, only clear | **H1** |
 | Q11 | The organiser's accreditation system's capabilities meet my needs. | Agreement (7-point) — UMUX-Lite | **H1 / H2** context |
 | Q12 | The organiser's accreditation system is easy to use. | Agreement (7-point) — UMUX-Lite | **H1 / H2** context |
 

@@ -17,8 +17,8 @@
 |---|---|---|---|
 | **W1** | Football reporter, mid-size national daily | Her access is set by a federation she does not work for; her team's elimination changes her entitlements mid-tournament | End user — the Amina archetype. Run 1 D4 mid-size national outlet; blueprint stage 10 |
 | **W2** | Freelance reporter, no fixed outlet | Applies without a federation behind her; a refusal is terminal and unexplained | End user — Run 1 D4 freelance/independent. The weakest appeal path (D5 #11), and the person Principle 3 exists for |
-| **W3** | Media officer, Member Association | Distributes control keys and administers a quota she did not set; absorbs the anger for decisions taken above her | The federation side — blueprint stage 2, the zero-visibility step FIFA cannot see into |
-| **W4** | FIFA Event Media Operations, accreditation | Owns the state changes the HMW is about; must answer for what the system does and does not emit | FIFA-side stakeholder — the organisation that both causes and controls stage 10 |
+| **W3** | Media officer, Member Association | Distributes control keys and administers a quota she did not set; absorbs the anger for decisions taken above her | The federation side — blueprint stage 2, the zero-visibility step the governing body cannot see into |
+| **W4** | Tournament Event Media Operations, accreditation | Owns the state changes the HMW is about; must answer for what the system does and does not emit | governing-body-side stakeholder — the organisation that both causes and controls stage 10 |
 | **W5** | Crew coordinator, rights-holding broadcaster | Manages 40–120 credentials; already has a named contact and a spreadsheet that works | **The dissenter** — the Tomás archetype. Run 1 D4 large rights-holder; carries the NOISE-RESISTANCE objection from `04_ANALYSIS.md` |
 | **W6** | Venue accreditation supervisor, host city | Works the barrier from an access list that is stale by the time it matters | The gate — the second consumer of every state change (P05, GATE-DESYNC) |
 
@@ -41,7 +41,7 @@ Two days, per the course protocol: divergence on day one with the full group, co
 | First ideation — Value Proposition Canvas | 60 | Two teams, right-to-left on the canvas for the Amina segment: jobs, pains, gains → products/services, pain relievers, gain creators. Concrete and known friction only. Output written as risk-sorted assumptions. |
 | Prioritisation 1 | 20 | Teams present; group assesses and marks what carries. No ranking yet. |
 | Break | 15 | Food and coffee. Non-negotiable — the second ideation fails without it. |
-| Second ideation — beyond the boundaries | 45 | Feasibility suspended. Ideas permitted to be impractical, expensive, or dependent on things FIFA does not control. |
+| Second ideation — beyond the boundaries | 45 | Feasibility suspended. Ideas permitted to be impractical, expensive, or dependent on things the governing body does not control. |
 | Prioritisation 2 | 15 | Simulated Buy a Feature run against the full idea pool. |
 | Debrief | 15 | Close the divergent day; transition out of the workshop culture. No decisions taken. |
 | **Day 1 total** | **195** | **3h 15m** |

@@ -55,7 +55,7 @@ assertion, unaffected by content, and carries forward once the notice relocates 
 
 **Kept, unconditionally** (per Gate 0's non-removable findings): the `justSignedOut` `role="status"`
 announcement, the signed-in redirect to `/record`, and the disclosure (`landing__disclosure`,
-`Strong`/`Body`, unchanged content) — `LandingTests.TheLandingSaysItIsADemonstrationAndNotAFifaProduct`
+`Strong`/`Body`, unchanged content) — `LandingTests.TheLandingSaysItIsADemonstrationAndNotAnOfficialProduct`
 passes unmodified.
 
 **Removed**, because Landing sheds the sign-in role entirely (Gate 3 boundary, established when the
@@ -246,7 +246,7 @@ directly (a page that no longer exists as a route after §4); re-targeting at wh
 — see **R10** above.
 
 **Unaffected, confirm at Gate 5:** `LandingTests.TheLandingSaysWhatTheAppIs`,
-`TheLandingSaysItIsADemonstrationAndNotAFifaProduct`, `TheLandingIsNotAMarketingPage`;
+`TheLandingSaysItIsADemonstrationAndNotAnOfficialProduct`, `TheLandingIsNotAMarketingPage`;
 `SignInScreenTests.TheNoticeComesFirstAndStatesAllFourThings`,
 `TheNoticeNoLongerMakesTheTwoClaimsThatBecameFalse`, `TheNoticeIsBeforeTheFormInTheMarkup`,
 `ThePublishedCredentialsAreTheOnesThatActuallyWork` (reads `account.Identifier` live — passes

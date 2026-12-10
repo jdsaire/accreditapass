@@ -2,7 +2,7 @@
 
 **Status:** Final — approved and injected at v11, 16 Aug 2026. Fourth and final file of Run 4D, the design addendum
 dossier.
-**Authority:** `P-PROTOTYPE_FIFA_Run4-Scope-PATCH_v1.md` §2 ("The four decision reversals, stated
+**Authority:** `P-PROTOTYPE_Run4-Scope-PATCH_v1.md` §2 ("The four decision reversals, stated
 for the record") and §1 resolution table.
 **Purpose, stated once because it governs the whole file.** Project doctrine — Gate 0 of every
 mandate, and the v7 rename precedent before that — requires a reversal be recorded with its reason,
@@ -99,21 +99,21 @@ here because this is, unusually, a reversal of a reversal, and the file recordin
 rather than let the double negative pass unremarked.
 
 **What the intervening decision was.** Between v9 shipping and this patch, dark mode was slated for
-discontinuation and its trigger for removal — a decision made in response to the FIFA-branding
-question, on the reasoning that FIFA's own public site carries no dark mode and a closer visual
+discontinuation and its trigger for removal — a decision made in response to the governing-body-branding
+question, on the reasoning that the governing body's own public site carries no dark mode and a closer visual
 alignment with it would drop the feature. That decision is itself what R3 withdraws.
 
 **What §3.2's own justification for dark mode said, and why it survives.** `03_UI-DECISIONS.md`
 §3.2's closing paragraph grounds the whole dark/light requirement in Amina's context: *"Amina reads
 this app in a stadium concourse, phone in hand, moving between two devices across a tournament… a
 control that lives in a different corner depending on which device she's holding is a worse failure
-than it looks on a design system audit."* The concourse-context reasoning was never about FIFA's own
+than it looks on a design system audit."* The concourse-context reasoning was never about the governing body's own
 branding; it was about outdoor glare and device-switching, and neither of those changed when the
 branding question came up.
 
 **What changed.** Resolution 4 settles the branding question as *inspired-by*, not *matching*, and
 resolution 3 makes Apple HIG — which does support dark mode — the governing design authority rather
-than FIFA's site. With the discontinuation's own premise (closer FIFA alignment) replaced by a
+than the governing body's site. With the discontinuation's own premise (closer the governing body alignment) replaced by a
 different governing authority that has no such constraint, the reasoning for discontinuing no longer
 applies, and the original §3.2 reasoning for having it in the first place was never touched.
 

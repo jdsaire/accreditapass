@@ -1,4 +1,4 @@
-﻿@inherits LayoutComponentBase
+@inherits LayoutComponentBase
 @implements IDisposable
 @inject LocaleService L
 
@@ -16,40 +16,51 @@
         <NavMenu />
     </div>
 
-    <main>
-        @* A persistent row above the content column, and the content column.
-           The row carries who is signed in — the one question every screen has
-           to answer without being asked, and the one the sidebar could not
-           answer on a phone, because the sidebar collapses there and this does
-           not. It is not the theme strip this element once held: that strip was
-           deleted rather than repurposed, and nothing about appearance lives
-           here. *@
-        <div class="top-row px-4">
-            @* The sidebar was fixed in place at every width above the phone
-               breakpoint: the nav list is the app's own furniture, and a person
-               reading a hundred-and-four-row match list has no way to give the
-               content column that 200px back. This gives it back.
+    <div class="main-column">
+        <main>
+            @* A persistent row above the content column, and the content column.
+               The row carries who is signed in — the one question every screen has
+               to answer without being asked, and the one the sidebar could not
+               answer on a phone, because the sidebar collapses there and this does
+               not. It is not the theme strip this element once held: that strip was
+               deleted rather than repurposed, and nothing about appearance lives
+               here. *@
+            <div class="top-row px-4">
+                @* The sidebar was fixed in place at every width above the phone
+                   breakpoint: the nav list is the app's own furniture, and a person
+                   reading a hundred-and-four-row match list has no way to give the
+                   content column that 200px back. This gives it back.
 
-               The control lives here rather than in the sidebar because it has
-               to be reachable in both states, and a button inside the thing it
-               hides cannot bring it back. Below the breakpoint the sidebar
-               already collapses behind NavMenu's own toggle, so this one stays
-               out of the way there rather than competing with it. *@
-            <button type="button"
-                    class="top-row__sidebar-toggle"
-                    aria-expanded="@SidebarExpanded"
-                    aria-controls="nav-menu"
-                    title="@SidebarToggleLabel"
-                    @onclick="ToggleSidebar">
-                <span class="top-row__sidebar-toggle-icon" aria-hidden="true">@(sidebarHidden ? "»" : "«")</span>
-                <span class="visually-hidden">@SidebarToggleLabel</span>
-            </button>
-            <SessionBar />
-        </div>
-        <article class="content px-4" id="main-content" tabindex="-1">
-            @Body
-        </article>
-    </main>
+                   The control lives here rather than in the sidebar because it has
+                   to be reachable in both states, and a button inside the thing it
+                   hides cannot bring it back. Below the breakpoint the sidebar
+                   already collapses behind NavMenu's own toggle, so this one stays
+                   out of the way there rather than competing with it. *@
+                <button type="button"
+                        class="top-row__sidebar-toggle"
+                        aria-expanded="@SidebarExpanded"
+                        aria-controls="nav-menu"
+                        title="@SidebarToggleLabel"
+                        @onclick="ToggleSidebar">
+                    <span class="top-row__sidebar-toggle-icon" aria-hidden="true">@(sidebarHidden ? "»" : "«")</span>
+                    <span class="visually-hidden">@SidebarToggleLabel</span>
+                </button>
+                <SessionBar />
+            </div>
+            <article class="content px-4" id="main-content" tabindex="-1">
+                @Body
+            </article>
+        </main>
+        <footer class="lab-colophon" aria-label="Lab attribution">
+            <span>JD·SAIRE AI LAB</span>
+            <span aria-hidden="true">·</span>
+            <span class="lab-colophon__version">v1.0.0</span>
+            <span aria-hidden="true">·</span>
+            <a href="https://jdsaire.com/work/accreditapass/" target="_blank" rel="noopener noreferrer">Architecture Brief</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://jdsaire.com" target="_blank" rel="noopener noreferrer">jdsaire.com</a>
+        </footer>
+    </div>
 </div>
 </LocaleProvider>
 

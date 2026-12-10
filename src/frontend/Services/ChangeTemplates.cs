@@ -50,9 +50,9 @@ internal static class ChangeTemplates
           + "uma alteração própria, com o motivo anexado.");
 
     public static LocalizedText RequestDecidedBy { get; } = new(
-        En: "FIFA Event Media Operations (simulated — no request is actually sent)",
-        Es: "FIFA Event Media Operations (simulado: no se envía ninguna solicitud)",
-        Pt: "FIFA Event Media Operations (simulado: nenhum pedido é realmente enviado)");
+        En: "Tournament Media Operations (simulated: no request is actually sent)",
+        Es: "Tournament Media Operations (simulado: no se envía ninguna solicitud)",
+        Pt: "Tournament Media Operations (simulado: nenhum pedido é realmente enviado)");
 
     public static LocalizedText WithdrawalWhatChanged(int? matchNumber) => matchNumber is int match
         ? new LocalizedText(

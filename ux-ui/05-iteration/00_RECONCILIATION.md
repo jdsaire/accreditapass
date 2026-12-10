@@ -81,7 +81,7 @@ here.
 
 ### R8 — Demo account identifier renaming
 
-**Annotation says:** rename `demo_shopper1`-style ShopEase identifiers into FIFA equivalents like
+**Annotation says:** rename `demo_shopper1`-style ShopEase identifiers into the governing body equivalents like
 `demo_staff1`.
 
 **Codebase says**, `Services/DemoAccountStore.cs`, on why `Identifier` equals `CredentialId`:
@@ -150,7 +150,7 @@ source prompt, names a file under `ux-ui/`.
 
 ## Next
 
-Gate 1 — Navigation, top bar, and iconography. Resolves **R9**, specifies the top bar's FIFA
+Gate 1 — Navigation, top bar, and iconography. Resolves **R9**, specifies the top bar's the governing body
 equivalent of `CartSummary` (or its deliberate absence), and adds the four nav icons.
 
 Stopping here for approval.

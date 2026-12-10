@@ -67,7 +67,7 @@ single table to score against instead of three separate files.
 
 `00`'s journeys had no locale and no theme to vary; this build has three locales and two themes, and
 the mandate requires both be exercised by at least one attempt rather than asserted from the source
-alone (`P-EVALUATION_FIFA_Run04-Scope.md` §4, Gate 1).
+alone (`P-EVALUATION_Run04-Scope.md` §4, Gate 1).
 
 | Requirement | Where it lands | Why here |
 |---|---|---|
@@ -95,7 +95,7 @@ the roster is not expanded to reach a rounder number.
 | 5 | **W2** | Task 2 | English | Light |
 | 6 | **W2** | Task 3 | English | **Dark** |
 
-Each roster member's relevant constraint, restated in one line per `P-EVALUATION_FIFA_Run04-Scope.md`
+Each roster member's relevant constraint, restated in one line per `P-EVALUATION_Run04-Scope.md`
 Gate 1's own requirement — so this file is legible without opening `02-ideation/01_WORKSHOP-PROTOCOL.md`:
 
 - **W1** — quota-dependent, mid-size outlet, primary design target. Her constraint is that a

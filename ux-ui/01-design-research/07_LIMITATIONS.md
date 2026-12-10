@@ -11,11 +11,11 @@
 
 Two passes.
 
-**Run 1** was secondary research against primary sources: FIFA's own accreditation guidance and advisories for 2026, FIFA's post-tournament figures, the AIPS protest letter of 6 June 2026, IFJ documentation, and comparator systems (Qatar 2022, Russia 2018, Olympic OBS/OIS/Rate Card, NFL credentialing). Every claim in `RUN1_EVIDENCE-BASE.md` is tagged `[VERIFIED]`, `[INFERRED]` or `[REPORTED]`. That file is the only evidence in this repo.
+**Run 1** was secondary research against primary sources: the governing body's own accreditation guidance and advisories for 2026, the governing body's post-tournament figures, the AIPS protest letter of 6 June 2026, IFJ documentation, and comparator systems (Qatar 2022, Russia 2018, Olympic OBS/OIS/Rate Card, NFL credentialing). Every claim in `RUN1_EVIDENCE-BASE.md` is tagged `[VERIFIED]`, `[INFERRED]` or `[REPORTED]`. That file is the only evidence in this repo.
 
 **Run 2** — everything else here — is a simulated study with no human participants. The screener, consent notice, survey and interview guide in `02_INSTRUMENTS.md` were written as if for real fielding and then administered to nobody. The 30 survey rows and 5 interview transcripts were authored by the same person who wrote the hypotheses, generating data consistent with Run 1's documented pain points. That data was then analysed as if it were real, using standard descriptives, two inferential tests, and thematic coding.
 
-No journalist, federation officer or FIFA employee was interviewed, surveyed, observed or contacted at any point.
+No journalist, federation officer or the governing body employee was interviewed, surveyed, observed or contacted at any point.
 
 ---
 
@@ -29,7 +29,7 @@ No journalist, federation officer or FIFA employee was interviewed, surveyed, ob
 | **n = 30 survey** | A floor for analytical mechanics — enough to run stratified descriptives and two tests and demonstrate the pipeline executes. Never presented as powered; the largest stratum holds 8 respondents and the smallest 2. |
 | **n = 5 interviews** | Enough accounts to ground two personas, an empathy map and three scenarios in concrete detail. No saturation claim is made anywhere, because none is available at this n and none would be meaningful on authored transcripts. |
 | **Two methods only** | Survey plus interviews. Diary studies, contextual inquiry and usability testing all require the real participants this study does not have; simulating them would have compounded fiction rather than adding method. |
-| **3 of 10 evidence gaps** | Gaps 4, 5 and 7 — and only their demand-side halves. The factual halves (what FIFA's quota formula actually is, what the 2026 credential actually was) cannot be closed by inference, and pretending otherwise would have been the study's worst failure. |
+| **3 of 10 evidence gaps** | Gaps 4, 5 and 7 — and only their demand-side halves. The factual halves (what the governing body's quota formula actually is, what the 2026 credential actually was) cannot be closed by inference, and pretending otherwise would have been the study's worst failure. |
 | **Reduced artifact set** | Two personas, one empathy map, three scenarios, one blueprint. Artifacts are only as good as the accounts under them; five personas on five synthetic transcripts is decoration. |
 | **Journey Map omitted** | Its emotional trajectory is carried as a column in the service blueprint. A separate map would restate the same sequence with less operational detail. |
 | **Trilingual scope (EN/ES/PT)** | A product decision inherited by the instruments, which is why translation risk is flagged per-item rather than in general. |
@@ -46,7 +46,7 @@ It is reported as a failure rather than quietly rewritten. But the honesty cuts 
 
 ## 4. What the deliverables legitimately support
 
-- **Design direction.** The service blueprint's identification of four zero-visibility stages, and the isolation of stage 10 — mid-tournament reallocation — as the one FIFA both causes and fails to communicate. That analysis rests on Run 1's `[VERIFIED]` lifecycle, not on simulated data.
+- **Design direction.** The service blueprint's identification of four zero-visibility stages, and the isolation of stage 10 — mid-tournament reallocation — as the one the governing body both causes and fails to communicate. That analysis rests on Run 1's `[VERIFIED]` lifecycle, not on simulated data.
 - **Information-architecture reasoning.** The argument that accreditation must be modelled as a live state object rather than a terminal approval artifact follows from the documented existence of post-approval quota change, not from any survey response.
 - **Failure-mode awareness.** The scenarios name real, sourced failure classes — visa nullification of valid accreditation, elimination-driven reallocation, two-token access denial.
 - **A defensible product rationale.** A reader can trace every design decision back through theme, code and pain point to a citable Run 1 source, and can see where that chain stops.
@@ -56,7 +56,7 @@ It is reported as a failure rather than quietly rewritten. But the honesty cuts 
 
 - Any empirical claim about real journalists, real outlets or real federations.
 - Any percentage in this repo. Not one describes a population. The 80%, the 8/30, the UMUX-Lite means and both p-values are properties of an authored file.
-- Any validated persona. Amina R. and Tomás L. are composites of synthetic accounts, not of interviews.
+- Any verified persona. Amina R. and Tomás L. are composites of synthetic accounts, not of interviews.
 - Any usability benchmark. The UMUX-Lite figures cannot be compared to published norms, because no one answered the items.
 - Any prioritisation by frequency or severity. Which failures matter most to most people is exactly what a representative sample would establish, and none was drawn.
 - Any claim of thematic saturation, inter-rater reliability, or generalisability of any kind.
@@ -73,7 +73,7 @@ Simulated data with rigorous provenance meets that requirement. A small convenie
 
 ## 7. Closing statement
 
-This repository contains no evidence about journalists. It contains a documented chain of reasoning from published, primary-sourced facts about how FIFA media accreditation actually worked in 2026, through a simulated study that is labelled as simulated on every file and in every table, to a set of design decisions that can be individually traced, individually challenged, and individually discarded. Where the reasoning depends on inference, it says so; where it depends on invention, it says that too. One of its two hypotheses failed, and the failure is reported in full alongside the reason the failure proves nothing. The correct reading of this work is not that its findings are weak but that they are not findings at all — they are a design rationale with its provenance fully exposed, which is a more useful artifact than a small study overclaiming its reach, and a more honest one than a product built on assumptions nobody wrote down.
+This repository contains no evidence about journalists. It contains a documented chain of reasoning from published, primary-sourced facts about how the governing body media accreditation actually worked in 2026, through a simulated study that is labelled as simulated on every file and in every table, to a set of design decisions that can be individually traced, individually challenged, and individually discarded. Where the reasoning depends on inference, it says so; where it depends on invention, it says that too. One of its two hypotheses failed, and the failure is reported in full alongside the reason the failure proves nothing. The correct reading of this work is not that its findings are weak but that they are not findings at all — they are a design rationale with its provenance fully exposed, which is a more useful artifact than a small study overclaiming its reach, and a more honest one than a product built on assumptions nobody wrote down.
 
 ---
 

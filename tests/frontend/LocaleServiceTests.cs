@@ -74,7 +74,7 @@ public class LocaleServiceTests
             // languages rather than a missed translation.
             "phase.final",
 
-            // The name of a FIFA department. 11 §3's rule sends a name that
+            // The name of the tournament media operations department. 11 §3's rule sends a name that
             // identifies a thing rather than describing it to English, and this
             // is one — translating it would invent a department nobody can find.
             "help.contact.fifaStrong",

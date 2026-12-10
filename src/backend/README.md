@@ -1,9 +1,7 @@
 # src/backend/
 
 The ASP.NET Core Web API. **This is the code.** The plain-language
-documentation for it is in [`backend/`](../../backend/README.md) at the
-repository root — a different folder, with a deliberately similar name, and the
-easiest thing in this repository to confuse.
+documentation for it is in [`docs/backend/`](../../docs/backend/README.md).
 
 ## Why this folder exists
 
@@ -36,7 +34,7 @@ dotnet run --project src/backend
 ```
 
 It listens on `http://localhost:5226` and describes itself at
-`/openapi/v1.json`. [`backend/05_RUNNING-AND-DEPLOYING.md`](../../backend/05_RUNNING-AND-DEPLOYING.md)
+`/openapi/v1.json`. [`docs/backend/05_RUNNING-AND-DEPLOYING.md`](../../docs/backend/05_RUNNING-AND-DEPLOYING.md)
 covers running it alongside the frontend.
 
 ## Three things that surprise people
@@ -50,7 +48,7 @@ which would make this API easier to understand or to run.
 **The authentication is simulated.** The token is a fixed string, published in
 this repository and printed in the documentation. There is no user, no
 credential store, no signature. It demonstrates where such a check belongs in a
-request pipeline; it secures nothing, and every file that touches it says so.
+request pipeline; it enforces no real access control, and every file that touches it says so.
 
 **It shares no code with the frontend.** There is no project reference in either
 direction, and the models are mirrored rather than shared. Two programs that

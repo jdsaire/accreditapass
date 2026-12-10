@@ -13,7 +13,7 @@ A simulated card sort and a specification pass. One person, one chat session, no
 
 Six synthetic participants, W1–W6, carried from `02-ideation`. They were authored, not recruited. Their groupings, their disagreements, their label rejections and their objections were all written by the same person who then decided what the information architecture should be. Where they disagree, they disagree because the author staged a disagreement he already knew existed.
 
-This mandate rests on two prior mandates that were themselves simulated. `01-design-research` ran a simulated research pass; `02-ideation` ran a simulated workshop. The evidence base underneath all three is real — FIFA-published sources, the AIPS protest, tournament documentation — but every layer built on top of it is authored. Errors in the research mandate propagate here undetected, because nothing in this mandate is positioned to catch them.
+This mandate rests on two prior mandates that were themselves simulated. `01-design-research` ran a simulated research pass; `02-ideation` ran a simulated workshop. The evidence base underneath all three is real — the governing body-published sources, the AIPS protest, tournament documentation — but every layer built on top of it is authored. Errors in the research mandate propagate here undetected, because nothing in this mandate is positioned to catch them.
 
 ---
 
@@ -74,7 +74,7 @@ The objective of this repository is to demonstrate development capability. The U
 
 Given that objective and a one-person, no-budget constraint, the alternative to a documented simulation was not a real study. It was no design record at all: screens chosen by taste, defended after the fact. A simulation that labels every synthetic input, tags every decision by provenance, and states what it cannot establish is more useful to a reviewer than an undocumented build, and more honest than a study of five convenience participants presented as evidence.
 
-The discipline that makes this defensible is the labelling. `SIMULATED — NOT EVIDENCE` appears on every file containing authored participant output. Every insight carries a provenance tag. Every mocked value is named as mocked in `06_DATA-MODEL.md` §6, because a demo that quietly implies a live FIFA integration is a lie by interface — and so is a design process that quietly implies users were consulted.
+The discipline that makes this defensible is the labelling. `SIMULATED — NOT EVIDENCE` appears on every file containing authored participant output. Every insight carries a provenance tag. Every mocked value is named as mocked in `06_DATA-MODEL.md` §6, because a demo that quietly implies a live the governing body integration is a lie by interface — and so is a design process that quietly implies users were consulted.
 
 ---
 

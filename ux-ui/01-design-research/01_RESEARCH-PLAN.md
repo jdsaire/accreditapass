@@ -8,9 +8,9 @@
 
 ## 1. Research goal (SMART)
 
-> **Find out what a journalist needs to be told, and how fast, at the exact moment their access falls apart after they thought it was already settled: when their application gets rejected, when their confirmed spot is taken away mid-tournament, or when they're turned away at the stadium gate.**
+> **Find out what a journalist needs to be told, and how quick, at the exact moment their access falls apart after they thought it was already settled: when their application gets rejected, when their confirmed spot is taken away mid-tournament, or when they're turned away at the stadium gate.**
 
-**Justification.** Each moment is the same broken promise — access seemed secured, then wasn't — and each maps to one of the three gaps this study is allowed to touch: rejection (Gap 4), mid-tournament reallocation (Gap 7), and gate-level denial tied to the credential itself (Gap 5).
+**Justification.** Each moment is the same broken promise — access seemed confirmed, then wasn't — and each maps to one of the three gaps this study is allowed to touch: rejection (Gap 4), mid-tournament reallocation (Gap 7), and gate-level denial tied to the credential itself (Gap 5).
 The goal is achievable on simulated data because the answer we need is a description of what to show and how soon — not a measured fact about how often each moment actually happens. It is met when we can say, in plain words, what each of the three moments should tell the person and how quickly; it fails if any of the three stays vague.
 
 ---
@@ -27,7 +27,7 @@ At each of the three failure moments, the dominant grievance is the absence of s
 
 ### H2 — The two-token split is a mental-model failure, not an information-supply failure
 
-Misunderstanding of accreditation versus per-match media ticket persists independently of exposure to FIFA's published guidance and of years of tournament experience. Experienced applicants who have read the rules still mispredict what their credential permits at the turnstile.
+Misunderstanding of accreditation versus per-match media ticket persists independently of exposure to the governing body's published guidance and of years of tournament experience. Experienced applicants who have read the rules still mispredict what their credential permits at the turnstile.
 
 **Disconfirming observation:** correct prediction of credential permissions rises with years of experience or with self-reported guidance-reading — i.e. veterans get it right and only newcomers err. That result reclassifies the problem as onboarding, not information architecture, and the v1 labelling work loses its justification.
 
@@ -55,7 +55,7 @@ Stratified across the seven Run 1 archetypes (D4), weighted toward the archetype
 | Mid-size national outlet | 8 | Quota-dependent; carries pains 3, 4, 17 — the Gate 5 primary persona |
 | Freelance / independent | 6 | Weakest appeal path; carries pains 4, 11 — central to gap 4 |
 | Large rights-holding broadcaster | 4 | Operationally complex; the second Gate 5 persona |
-| Wire / photo agency | 4 | FIFA-direct track; the matchday-position contrast case |
+| Wire / photo agency | 4 | governing-body-direct track; the matchday-position contrast case |
 | Non-rights broadcaster | 3 | Structurally excluded category; a source of disconfirming voices |
 | Host-city local press | 3 | Separate track; tests whether findings generalise across tracks |
 | Digital creator | 2 | No defined category; included to keep the emerging case visible |

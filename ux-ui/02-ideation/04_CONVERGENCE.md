@@ -31,19 +31,19 @@ Nothing is deleted. Ideas that fail a test are marked and excluded from prioriti
 | ID-12 | The official channel is faster than the group chat | `[SIMULATED]` | Y | Y | **Outcome, not an idea** — a success condition of ID-02 + ID-13, not separately buildable (§2.3) |
 | ID-13 | Messages tiered by consequence, derived from change type not user config | `[SOURCED]` | Y | Y | In |
 | ID-14 | Mandatory next-step field, including "nothing, and here is who decided" | `[SOURCED]` | Y | Y | In |
-| ID-15 | MA key hand-off instrumented for FIFA visibility | `[SOURCED]` | **N** | Y | **Excluded** — pre-approval distribution, not post-confirmation change. Remains a live Run 1 recommendation outside this mandate. |
+| ID-15 | MA key hand-off instrumented for the governing body visibility | `[SOURCED]` | **N** | Y | **Excluded** — pre-approval distribution, not post-confirmation change. Remains a live Run 1 recommendation outside this mandate. |
 | ID-16 | Forwardable, timestamped record of a change | `[ASSUMPTION]` | Y | Y | In |
 | ID-17 | Delivery timed to her local time and travel state, with imminence override | `[ASSUMPTION]` | Y | Y | In |
 | ID-18 | Escalation route reachable from the barrier when app and gate disagree | `[SIMULATED]` | Y | Y | In |
-| ID-19 | FIFA issues the control key directly if the MA has not | `[SOURCED]` | Y | **N** | **Excluded** — *replacing the Member Association relationship* |
-| ID-20 | FIFA-negotiated pre-cleared press entry status | `[SOURCED]` | Y | **N** | **Excluded** — *visas and entry permits*. Fragment survives in ID-11. |
+| ID-19 | the governing body issues the control key directly if the MA has not | `[SOURCED]` | Y | **N** | **Excluded** — *replacing the Member Association relationship* |
+| ID-20 | governing-body-negotiated pre-cleared press entry status | `[SOURCED]` | Y | **N** | **Excluded** — *visas and entry permits*. Fragment survives in ID-11. |
 | ID-21 | Floating reserve reallocated directly to eliminated teams' press | `[SIMULATED]` | Y | **N** | **Excluded** — *quota size and allocation politics*; secondarily *guaranteeing access*. Fragment survives as a Principle 2 reading. |
 | ID-22 | Access forecast: entitlements shown under each result before the match | `[SIMULATED]` | Y | Y | In |
 | ID-23 | Self-updating e-ink physical credential | `[SIMULATED]` | Y | Y | In — survives both tests; placed on effort honestly (§2.1) |
 | ID-24 | Official presence inside the messaging groups journalists already use | `[SIMULATED]` | Y | Y | In, **with hazard** |
 | ID-25 | A named human contact for every applicant regardless of track | `[SOURCED]` | Y | Y | In, **as a staffing dependency** |
 | ID-26 | Platform holds refundable travel options, releases on change | `[ASSUMPTION]` | **N** | Y | **Excluded** — attacks the cost, not the notice. Also unbounded scope creep into travel. |
-| ID-27 | Accreditation identity persists across FIFA events | `[SOURCED]` | **N** | Y | **Excluded** — shortens future silence; does not tell her about a change. Live Run 1 recommendation elsewhere. |
+| ID-27 | Accreditation identity persists across the governing body events | `[SOURCED]` | **N** | Y | **Excluded** — shortens future silence; does not tell her about a change. Live Run 1 recommendation elsewhere. |
 | ID-28 | Appeal as a first-class state with its own clock and terminus | `[SOURCED]` | **N** | Y | **Excluded** — post-refusal recourse, not pre-refusal notice. Gap 4 work, and genuinely needed; not this HMW. |
 | ID-29 | Gate reads live state device-to-device, no network in the path | `[SIMULATED]` | Y | Y | In |
 | ID-30 | Tournament-wide public change feed | `[SIMULATED]` | Y | Y | In, **with hazard** |
@@ -94,7 +94,7 @@ A note on the exclusions that hurt: ID-07, ID-28 and ID-15 are all good, sourced
 
 ### 3.1 Round one — independent allocation
 
-| ID | Price | W1 reporter | W2 freelance | W3 MA officer | W4 FIFA ops | W5 broadcaster | W6 gate | Raised | Funded |
+| ID | Price | W1 reporter | W2 freelance | W3 MA officer | W4 Tournament ops | W5 broadcaster | W6 gate | Raised | Funded |
 |---|---|---|---|---|---|---|---|---|---|
 | ID-02 live state + change log | 250 | 40 | 20 | 30 | 60 | — | — | 150 | No |
 | ID-03 emit to the gate | 200 | — | — | — | 40 | — | 70 | 110 | No |

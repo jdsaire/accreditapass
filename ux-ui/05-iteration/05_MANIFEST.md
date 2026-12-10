@@ -141,7 +141,7 @@ zero entries touch those paths, matching Gate 0's commitment.
 | `IconTests.cs` | **Additive only** — extend `[InlineData]` with 5 new icon names; existing 3 cases unchanged | 1 |
 | *(pagination tests, if any exist beyond `EventList`'s own coverage)* | Numbered-page-button assertions → Show-more | 4 |
 
-*Note: the 15-file identifier sweep and `SignOutTests`/`LanguageSwitchTests`/`ThemeTriggerPlacementTests`/`LandingTests` overlap in file identity where a file needed both an identifier-literal fix and a structural rewrite — each is counted once above under its primary cause; Claude Code should treat Gate 3 §6's table as the authoritative per-line source for the sweep regardless of which other gate also touches that file.*
+*Note: the 15-file identifier sweep and `SignOutTests`/`LanguageSwitchTests`/`ThemeTriggerPlacementTests`/`LandingTests` overlap in file identity where a file needed both an identifier-literal fix and a structural rewrite — each is counted once above under its primary cause; The implementation environment should treat Gate 3 §6's table as the authoritative per-line source for the sweep regardless of which other gate also touches that file.*
 
 **Confirmed unaffected, verified this gate (not assumed) — 18:**
 
@@ -211,7 +211,7 @@ different codebase (ShopEase) rather than a single evaluation dossier's remediat
   table names a package reference. The tri-state Appearance control in particular required none
   (Gate 2 §2 — `clearStoredTheme()` already existed, unused).
 - **The four frozen `ux-ui/` paths** — confirmed untouched, §2.
-- **Zero AI-attribution language** — a standing constraint for the eventual `/cc-deploy-prompts`
+- **Zero AI-attribution language** — a standing constraint for the eventual the build prompt workflow
   authoring, not something this dossier's own text needs to satisfy, but restated here as a
   carry-forward requirement for that next step.
 - **`git diff` against `TwoRecordsTests.cs`, `LocalizedChangeTests.cs`, `LocalizedSearchTests.cs`
@@ -230,7 +230,7 @@ different codebase (ShopEase) rather than a single evaluation dossier's remediat
 | R10 | MyAccess redirects to `/signin` | Renders `SignInForm` inline instead; `/signin` retired outright | CLOSED |
 | R11 | Group Phase capacity premise | Factually impossible (all played); rescoped to 16 unplayed knockout fixtures | OPENED & CLOSED |
 
-All six resolved. Zero open conflicts entering `/cc-deploy-prompts`.
+All six resolved. Zero open conflicts entering the build prompt workflow.
 
 ---
 
@@ -239,7 +239,7 @@ All six resolved. Zero open conflicts entering `/cc-deploy-prompts`.
 Five gates, approved in sequence, zero open questions, every retired key enumerated across all
 three locales (§1, enforced by an existing test rather than only asserted), every broken test
 named against the actual 30-file inventory (§3), every file's action and originating gate recorded
-(§2), and a commit sequence a `/cc-deploy-prompts` run can convert directly into an XML deploy
+(§2), and a commit sequence a the build prompt workflow run can convert directly into an XML deploy
 prompt.
 
-**This dossier is ready for `/cc-deploy-prompts`.**
+**This dossier is ready for the build prompt workflow.**

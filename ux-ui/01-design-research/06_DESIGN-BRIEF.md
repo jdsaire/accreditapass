@@ -22,7 +22,7 @@ Notification scope is a hard requirement, not a setting: tracks with a named hum
 
 > ## How might we tell a journalist that their access has changed before they discover it by being refused?
 
-**Why this one.** It traces directly to T2, the only theme where FIFA both causes the failure and controls the fix (blueprint stage 10). It is narrow enough to design against — the unit of work is a state transition and its message — and it does not smuggle a solution: nothing in it names a channel, a screen, or a technology.
+**Why this one.** It traces directly to T2, the only theme where the governing body both causes the failure and controls the fix (blueprint stage 10). It is narrow enough to design against — the unit of work is a state transition and its message — and it does not smuggle a solution: nothing in it names a channel, a screen, or a technology.
 
 ---
 
@@ -43,9 +43,9 @@ The most severe failures in Run 1 are legal and diplomatic. The platform must no
 | Out of scope | Why | What the platform does at that edge instead |
 |---|---|---|
 | **Visas and entry permits** | Consular decisions belong to host states. The 2026 denials (AIPS, June 2026) happened to correctly accredited journalists. | Records visa class against the itinerary and flags a known incompatibility — single-entry against cross-border fixtures — at the moment the class is known. |
-| **Security vetting outcomes** | National authorities decide; FIFA cannot overturn or explain their reasoning. | Shows that vetting is in progress and that FIFA is not the decision-maker, rather than showing nothing for weeks. |
-| **Quota size and allocation politics** | Who gets how many places is a governance question between FIFA and Member Associations. | Makes the *current* quota state and its changes legible to the person affected. It does not argue about fairness. |
-| **Replacing the Member Association relationship** | Key distribution is federation-controlled and outside FIFA's authority. | Instruments the hand-off so FIFA can see undistributed keys — visibility, not control. |
+| **Security vetting outcomes** | National authorities decide; the governing body cannot overturn or explain their reasoning. | Shows that vetting is in progress and that the governing body is not the decision-maker, rather than showing nothing for weeks. |
+| **Quota size and allocation politics** | Who gets how many places is a governance question between the governing body and Member Associations. | Makes the *current* quota state and its changes legible to the person affected. It does not argue about fairness. |
+| **Replacing the Member Association relationship** | Key distribution is federation-controlled and outside the governing body's authority. | Instruments the hand-off so the governing body can see undistributed keys — visibility, not control. |
 | **Guaranteeing access** | Accreditation never guaranteed match access, and won't. | Makes the two-token split explicit at approval rather than at the barrier. |
 
 ---
@@ -72,7 +72,7 @@ All three are **baseline-free**: no measurement of the 2026 incumbent exists (se
 5. `00_SCOPE.md` — before claiming the build is evidence-based, read what this study can and cannot establish.
 
 **Ignore, and do not cite as justification:**
-- Every number in `04_ANALYSIS.md` §1. The p-values, the UMUX-Lite means, the 80% and the 8/30 are properties of an authored file. They validated the pipeline and nothing else.
+- Every number in `04_ANALYSIS.md` §1. The p-values, the UMUX-Lite means, the 80% and the 8/30 are properties of an authored file. They verified the pipeline and nothing else.
 - `survey_master.csv` and `interviews_master.json` as evidence of anything. They are provenance for the personas and themes, not findings.
 - Run 1's `[INFERRED]` and `[REPORTED]` rows as settled fact when a build decision turns on them.
 
