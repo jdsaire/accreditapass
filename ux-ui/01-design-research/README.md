@@ -48,5 +48,5 @@ UX dossier for this app.
 
 The source study references `App_P-Research.txt` and `P-Repo-Kickoff.txt` for the
 project's original framing. Neither file exists in this repository at the time of this folder's
-addition, so no link to them is made here. This is a documented gap, not an oversight — see this
-run's Completion Report in [`handoff/v5/`](../../handoff/v5/) for the resolution.
+addition, so no link to them is made here. This is a documented gap, not an oversight; the
+run's limitations and scope boundaries are recorded directly in [`07_LIMITATIONS.md`](07_LIMITATIONS.md).
