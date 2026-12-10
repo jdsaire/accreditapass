@@ -123,7 +123,7 @@ public class ThemeTriggerPlacementTests
     }
 
     [Fact]
-    public void ChoosingSystemClearsTheStoredChoiceRatherThanStoringAThirdValue()
+    public async Task ChoosingSystemClearsTheStoredChoiceRatherThanStoringAThirdValue()
     {
         // The one new code path this gate introduces, and the first caller
         // clearStoredTheme() has ever had. "System" is not a third stored
@@ -137,9 +137,11 @@ public class ThemeTriggerPlacementTests
         var cleared = module.SetupVoid("clearStoredTheme");
 
         var control = context.Render<AppearanceControl>();
-        control.FindAll(".appearance-option")[0].Click();
+        var clickTask = control.FindAll(".appearance-option")[0].ClickAsync(new());
 
         cleared.SetVoidResult();
+        await clickTask;
+
         Assert.Single(context.JSInterop.Invocations["clearStoredTheme"]);
 
         // Nothing was stored in its place.
@@ -152,7 +154,7 @@ public class ThemeTriggerPlacementTests
     }
 
     [Fact]
-    public void ChoosingLightOrDarkAppliesAndStoresIt()
+    public async Task ChoosingLightOrDarkAppliesAndStoresIt()
     {
         using var context = NewContext();
         var module = context.JSInterop.SetupModule("./js/theme.js");
@@ -161,7 +163,7 @@ public class ThemeTriggerPlacementTests
         module.SetupVoid("storeTheme", _ => true).SetVoidResult();
 
         var control = context.Render<AppearanceControl>();
-        control.FindAll(".appearance-option")[2].Click();
+        await control.FindAll(".appearance-option")[2].ClickAsync(new());
 
         // Applied and stored together: storing is what makes the choice outlast
         // the session, applying is what makes it outlast a system flip during
