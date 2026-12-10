@@ -133,7 +133,7 @@ Static content: **Populated** only. No loading, empty, stale, or error state —
 **Why it exists with no task attached.** It is the app's existing write path and its only write surface. Gate 4 §6 flags plainly that no task tests it, and that this dossier will therefore not have predicted a break in it.
 **Route.** `/request/{id}` — renamed from `/register/{id}` (Gate 2 §4.1).
 **Existing file.** `Pages/Registration.razor`.
-**Changes.** Route and all copy renamed from "Register" to "Request access"; reuses `EventCard`'s validated-input pattern — per-field inline errors with `aria-describedby`, instance-unique IDs (Gate 3 §6).
+**Changes.** Route and all copy renamed from "Register" to "Request access"; reuses `EventCard`'s verified-input pattern — per-field inline errors with `aria-describedby`, instance-unique IDs (Gate 3 §6).
 **Cancel path — unresolved, and named here.** Gate 3 §7 flagged the heuristic 3 gap; Gate 4 §7 established that withdrawal is a *data* question, since CH-1 permits no second write path — a withdrawal is either a change written to the record or it does not exist. **Gate 6 decides this.** This spec therefore describes no cancel affordance, and that absence is a deferred decision rather than a design position.
 **States.** Empty (blank form) · Populated (in progress) · Submitting · Success (returns to My Access, where the resulting change appears — no separate confirmation screen, per CH-1) · Error (submission failed, input preserved, plainly stated) · Stale (N/A — a form does not go stale).
 

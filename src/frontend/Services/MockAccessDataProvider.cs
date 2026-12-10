@@ -787,11 +787,11 @@ public sealed class MockAccessDataProvider : IAccessDataProvider
                   + "estrutural, e o plano revisto tem menos posições do que aquele com que o seu "
                   + "pacote foi emitido."),
             nextStep: new LocalizedText(
-                En: "Ask your FIFA Media Partnerships contact to place your platform position "
+                En: "Ask your Tournament Media Partnerships contact to place your platform position "
                   + "on the revised allocation before the fixture.",
-                Es: "Pide a tu contacto de FIFA Media Partnerships que incluya tu posición en la "
+                Es: "Pide a tu contacto de Tournament Media Partnerships que incluya tu posición en la "
                   + "asignación revisada antes del partido.",
-                Pt: "Peça ao seu contacto da FIFA Media Partnerships para incluir a sua posição "
+                Pt: "Peça ao seu contacto da Tournament Media Partnerships para incluir a sua posição "
                   + "na alocação revista antes do jogo."),
             affectsMatchNumber: 90),
 
@@ -820,12 +820,12 @@ public sealed class MockAccessDataProvider : IAccessDataProvider
                   + "seleções permanecem dentro do seu território de direitos. A alocação "
                   + "reduz-se assim que esse jogo o resolver."),
             nextStep: new LocalizedText(
-                En: "Your FIFA Media Partnerships contact will confirm the position either way "
+                En: "Your Tournament Media Partnerships contact will confirm the position either way "
                   + "once the fixture is played. Nothing needs to be re-applied for.",
-                Es: "Tu contacto de FIFA Media Partnerships confirmará la posición en cualquiera "
+                Es: "Tu contacto de Tournament Media Partnerships confirmará la posición en cualquiera "
                   + "de los dos casos, una vez jugado el partido. No hay que volver a solicitar "
                   + "nada.",
-                Pt: "O seu contacto da FIFA Media Partnerships confirmará a posição em qualquer "
+                Pt: "O seu contacto da Tournament Media Partnerships confirmará a posição em qualquer "
                   + "dos casos, depois de o jogo ser disputado. Não é preciso voltar a "
                   + "candidatar-se a nada."),
             affectsMatchNumber: 98,

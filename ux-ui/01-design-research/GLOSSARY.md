@@ -13,7 +13,7 @@ These tags appear on almost every claim in the repo. They exist because the stud
 
 | Tag | In plain words |
 |---|---|
-| **`[SOURCED]`** | This traces back to a real, published document — usually something FIFA itself put out. Trustworthy. |
+| **`[SOURCED]`** | This traces back to a real, published document — usually something the governing body itself put out. Trustworthy. |
 | **`[SIMULATED]`** | This comes only from the made-up data in this study. It is not evidence of anything about real people. |
 | **`[ASSUMPTION]`** | Neither of the above. Someone reasoned their way to it. Treat with suspicion. |
 | **`[VERIFIED]` / `[INFERRED]` / `[REPORTED]`** | Used inside the Run 1 research file for its sources. *Verified* = confirmed in an official document. *Inferred* = reasonably deduced but not stated anywhere. *Reported* = a news outlet or trade publication said it, but no official source confirms it. |
@@ -34,7 +34,7 @@ These tags appear on almost every claim in the repo. They exist because the stud
 | **UX research** | Studying the people who will use a product, so it gets built around what they actually need rather than what the builders assume. |
 | **Primary research** | Going and asking people directly — interviews, surveys, watching them work. |
 | **Secondary research** | Reading what already exists — documents, reports, news. Run 1 was entirely this. |
-| **Guerrilla research** | Research done fast and cheap, by one or two people with no budget. The honest opposite of a funded, formal study. |
+| **Guerrilla research** | Research done quick and cheap, by one or two people with no budget. The honest opposite of a funded, formal study. |
 | **Qualitative** | Words. What people say, and what it means. Small numbers of people, studied closely. |
 | **Quantitative** | Numbers. How many, how often, how much. Larger numbers of people, studied shallowly. |
 | **Simulated (or synthetic) data** | Data somebody wrote by hand to look like real answers. Used here because no real people were available. It can demonstrate that an analysis works; it can never prove anything about the world. |
@@ -51,7 +51,7 @@ These tags appear on almost every claim in the repo. They exist because the stud
 | **Disqualification logic** | The rules for who the screener turns away, and why. |
 | **Sample** | The group of people studied, standing in for the much larger group you actually care about. |
 | **Stratified sample** | A sample deliberately built to include set numbers from each type of person, rather than whoever turns up. |
-| **Quota** *(in research)* | How many people of each type the sample is supposed to include. *(Note: "quota" means something completely different in the FIFA sections — see §3.)* |
+| **Quota** *(in research)* | How many people of each type the sample is supposed to include. *(Note: "quota" means something completely different in the governing body sections — see §3.)* |
 | **n** | Simply the number of people. "n = 30" means thirty people. |
 | **Statistical power** | Whether you have enough people for the numbers to mean anything. Thirty people does not. |
 | **Saturation** | The point in interviewing where new participants stop telling you anything new. This study never claims to have reached it. |
@@ -99,7 +99,7 @@ These tags appear on almost every claim in the repo. They exist because the stud
 | **Failure point** | A step where things are known to go wrong. |
 | **Wait state** | Time spent waiting with nothing to do and often nothing to see. In this service, one wait lasts weeks and shows the applicant nothing at all. |
 | **Journey map** | A simpler artifact showing a user's steps and feelings over time. Deliberately not produced here, because the blueprint already carries the emotional row. |
-| **Zero visibility (ZV)** | A step where FIFA itself cannot see what's happening — because a federation, a government, or a consulate is doing it. Marked throughout the blueprint. |
+| **Zero visibility (ZV)** | A step where the governing body itself cannot see what's happening — because a federation, a government, or a consulate is doing it. Marked throughout the blueprint. |
 | **How Might We (HMW)** | A design question phrased to invite solutions without naming one. Narrow enough to act on, open enough not to pre-decide the answer. |
 | **Information architecture (IA)** | How information is organised, named, and structured — what things are called and where they live. |
 | **Design principle** | A rule the team agrees to before designing, each paired here with what it forbids, so it constrains real decisions instead of decorating a slide. |
@@ -121,26 +121,26 @@ These tags appear on almost every claim in the repo. They exist because the stud
 | **Accreditation** | Official permission to work at an event as a member of the press. In football it is not a ticket — see the next two entries. |
 | **The two-token problem** | The central confusion in this project. A World Cup **accreditation** gets a journalist into the stadium's media centre and nothing more. Getting to the pitch, the players, or the press conference requires a **separate match ticket**, requested per match, limited to one match per day. Many people assume the first covers the second and find out otherwise at a barrier. |
 | **Media ticket** | That second permission — the per-match one. |
-| **Member Association (MA)** | A national football federation (the English FA, the Brazilian CBF, and so on). FIFA's members are these organisations, not individuals. |
-| **Control key** | A unique code a national federation gives a journalist. Without it, the application form cannot even be opened. This makes the federation, not FIFA, the gatekeeper — and FIFA cannot see how fairly or quickly keys are handed out. |
-| **Quota** *(in football)* | The number of press places FIFA allocates to each national federation, which then decides who gets them. *(Different from the research meaning in §2.)* |
+| **Member Association (MA)** | A national football federation (the English FA, the Brazilian CBF, and so on). the governing body's members are these organisations, not individuals. |
+| **Control key** | A unique code a national federation gives a journalist. Without it, the application form cannot even be opened. This makes the federation, not the governing body, the gatekeeper — and the governing body cannot see how fairly or quickly keys are handed out. |
+| **Quota** *(in football)* | The number of press places the governing body allocates to each national federation, which then decides who gets them. *(Different from the research meaning in §2.)* |
 | **Quota reallocation** | Those numbers changing mid-tournament — typically shrinking once a country's team is knocked out and its journalists are presumed to be going home. |
 | **Confederation** | One of six regional bodies grouping national federations: **UEFA** (Europe), **CONMEBOL** (South America), **CAF** (Africa), **AFC** (Asia), **CONCACAF** (North/Central America and Caribbean), **OFC** (Oceania). |
-| **Rights-holder** | A broadcaster that has paid for the right to televise matches. Handled by a separate, better-resourced FIFA process with a named contact. |
+| **Rights-holder** | A broadcaster that has paid for the right to televise matches. Handled by a separate, better-resourced the governing body process with a named contact. |
 | **Non-rights broadcaster (NRH)** | A broadcaster without those rights, allowed only limited news access. |
-| **Wire agency / photo agency** | Organisations like Reuters or AFP that supply news and images to many outlets at once. A small number apply to FIFA directly, bypassing the federation route. |
+| **Wire agency / photo agency** | Organisations like Reuters or AFP that supply news and images to many outlets at once. A small number apply to the governing body directly, bypassing the federation route. |
 | **Mixed zone** | A corridor players walk through after a match where journalists can stop them for comment. Requires the match ticket, not just accreditation. |
 | **Photo position** | An assigned spot at pitchside for a photographer. Limited, allocated per match, and heavily contested for big games. |
 | **Media centre** | The working room inside a stadium with desks, wifi and screens. What accreditation alone gets you. |
 | **IBC (International Broadcast Centre)** | The central hub where broadcasters run their operations for the whole tournament. |
-| **FIFA Media Hub** | FIFA's website for accreditation applications and match ticket requests. |
-| **Quota Management System (QMS)** | FIFA's internal system for tracking federation allocations and issuing control keys. |
-| **Security vetting** | A background check run by the host country's national authorities, not FIFA. FIFA cannot see the reasoning or overturn the outcome. |
+| **Tournament Media Hub** | the governing body's website for accreditation applications and match ticket requests. |
+| **Quota Management System (QMS)** | the governing body's internal system for tracking federation allocations and issuing control keys. |
+| **Security vetting** | A background check run by the host country's national authorities, not the governing body. the governing body cannot see the reasoning or overturn the outcome. |
 | **Single-entry visa** | A visa allowing one entry into a country. If a journalist leaves to follow their team to a neighbouring host country, they cannot come back — a documented and serious problem in 2026, when the tournament spanned three countries. |
 | **Biometric access** | Entry controlled by a physical characteristic such as a face scan, rather than by inspecting a card. |
-| **AIPS** | The international association of sports journalists. It formally protested to FIFA in June 2026 about accredited journalists being refused visas. |
+| **AIPS** | The international association of sports journalists. It formally protested to the governing body in June 2026 about accredited journalists being refused visas. |
 | **ATA carnet** | A customs document letting professional equipment cross borders temporarily without import duties. Relevant because broadcast gear crossed three countries in 2026. |
-| **Host city** | A city staging matches. Each runs its own local press arrangements alongside FIFA's. |
+| **Host city** | A city staging matches. Each runs its own local press arrangements alongside the governing body's. |
 
 ---
 

@@ -137,8 +137,8 @@
     "landing.title": "Know what changed about your access, before you're refused",
     "landing.lede": "A companion for journalists covering the 2026 World Cup. It shows what your accreditation currently permits, what has changed about it, and the reason attached to each change — so you find out from this screen rather than by being turned away at a barrier.",
     "landing.cta": "Book match facility",
-    "landing.disclosureStrong": "This is a portfolio demonstration, not a FIFA product.",
-    "landing.disclosureBody": "It is not affiliated with, endorsed by, or connected to FIFA. Every record, holder and decision in it is simulated. The match schedule is real; nothing else is.",
+    "landing.disclosureStrong": "This is a portfolio demonstration, not an official tournament product.",
+    "landing.disclosureBody": "It is not affiliated with, endorsed by, or connected to any tournament governing body. Every record, holder and decision in it is simulated. The match schedule is real; nothing else is.",
     "landing.signedOutStrong": "You are signed out.",
     "landing.signedOutBody": "The simulated session has ended. Signing in again, as either holder, starts a new one.",
     "signIn.title": "Sign in",
@@ -342,7 +342,7 @@
     "help.contact.officerBody": "— for anything about quota, allocation, or which of your colleagues holds which place.",
     "help.contact.centreStrong": "The accreditation centre in the host city",
     "help.contact.centreBody": "— for a credential that will not scan, a lost pass, or a disagreement at a barrier.",
-    "help.contact.fifaStrong": "FIFA Event Media Operations",
+    "help.contact.fifaStrong": "Tournament Media Operations",
     "help.contact.fifaBody": "— for a decision you believe was recorded against the wrong person or the wrong match.",
     "help.contact.mocked": "Contact routes are described here in general terms. This version of the app is a demonstration and carries no live contact details or integrations."
   }

@@ -55,7 +55,7 @@ Mann-Whitney U, years of experience compared between respondents answering Q1 co
 
 **H2 is not supported.** H2 predicted that misunderstanding persists *independently* of experience. The stated disconfirming observation in `01_RESEARCH-PLAN.md` — "correct prediction rises with years of experience" — is exactly what appeared. On this data the two-token problem looks like a novice problem, which would reclassify it as onboarding rather than information architecture.
 
-*Caption: pipeline validated, finding not established. This result is a property of how Gate 3 assigned experience values, not a discovery about journalists. It is reported because reversing a hypothesis after seeing data that contradicts it would be the more serious methodological failure — but the reversal itself carries no evidential weight either.*
+*Caption: pipeline verified, finding not established. This result is a property of how Gate 3 assigned experience values, not a discovery about journalists. It is reported because reversing a hypothesis after seeing data that contradicts it would be the more serious methodological failure — but the reversal itself carries no evidential weight either.*
 
 ### 1.4 Test 2 — H1: is reason preferred over speed?
 
@@ -63,9 +63,9 @@ Exact binomial test of the Q6 forced choice against chance (0.50).
 
 **24 / 30 (80.0%) chose reason-with-delay. p = 0.0014. 95% CI [0.61, 0.92]. Cohen's h = 0.64 (medium).**
 
-**H1 is consistent with the data.** Six respondents chose speed without reason — the disconfirming voices are present, concentrated among low-experience and structurally excluded respondents (R11, R23, R28), for whom a fast "no" ends the uncertainty sooner.
+**H1 is consistent with the data.** Six respondents chose speed without reason — the disconfirming voices are present, concentrated among low-experience and structurally excluded respondents (R11, R23, R28), for whom a quick "no" ends the uncertainty sooner.
 
-*Caption: pipeline validated, finding not established. The 80% figure is the rate Gate 3 wrote in. It describes the file, not the profession.*
+*Caption: pipeline verified, finding not established. The 80% figure is the rate Gate 3 wrote in. It describes the file, not the profession.*
 
 ### 1.5 What n = 30 can and cannot support
 

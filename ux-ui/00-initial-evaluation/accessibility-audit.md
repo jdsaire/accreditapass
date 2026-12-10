@@ -1,6 +1,6 @@
 # Accessibility Audit
 
-*(Audited under the app's original name, EventEase — since renamed to the FIFA Press App /
+*(Audited under the app's original name, EventEase — since renamed to the AccreditaPass /
 `src/FifaPressApp/` in v7. Preserved as historical record.)*
 
 EventEase assessed against **WCAG 2.2 Level AA** — the Web Content Accessibility Guidelines

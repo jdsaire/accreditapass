@@ -71,7 +71,7 @@ public class InteropTests
         }
 
         // And nothing in wwwroot/js is orphaned — a .js with no .ts would be a
-        // file nobody can safely regenerate.
+        // file nobody can reliably regenerate.
         foreach (var emitted in Directory.EnumerateFiles(
                      Path.Combine(RepoRoot(), "src", "frontend", "wwwroot", "js"), "*.js"))
         {

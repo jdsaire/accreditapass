@@ -23,7 +23,7 @@ This mandate's job was to turn that question into one buildable concept, and to 
 
 **Two.** The prioritisation exercise defunded the very moment the mandate exists to solve. The participant representing the target user spent her budget on infrastructure and abandoned the elimination warning she came for. That idea was carried forward *against* the result, with the override stated. A method that quietly wins over its own purpose has failed, and hiding that would have been the real failure.
 
-**Three.** Nine ideas were excluded, and the three that hurt most — a direct control-key issuance, a FIFA-negotiated press entry channel, a floating quota reserve — were the ones aimed at the most severe problems in the evidence base. They cross boundaries the platform has no authority over. Their rejections are written down with the row each violated.
+**Three.** Nine ideas were excluded, and the three that hurt most — a direct control-key issuance, a governing-body-negotiated press entry channel, a floating quota reserve — were the ones aimed at the most severe problems in the evidence base. They cross boundaries the platform has no authority over. Their rejections are written down with the row each violated.
 
 ---
 
@@ -48,7 +48,7 @@ All six are synthetic. Each was seated to represent a documented side of the ser
 | **W1** | Mid-size national reporter — the Amina archetype | The person the concept is built for. Her access is set by a federation she does not work for. |
 | **W2** | Freelance, no federation behind her | The weakest appeal path in the evidence base. The person Principle 3 exists for. |
 | **W3** | Member Association media officer | The federation side. Absorbs anger for decisions taken above her. |
-| **W4** | FIFA Event Media Operations | Owns the state changes the question is about. |
+| **W4** | Tournament Event Media Operations | Owns the state changes the question is about. |
 | **W5** | Rights-holding broadcaster crew coordinator — the Tomás archetype | **The dissenter.** Has a named contact, a working spreadsheet, and no interest in more messages. Seated deliberately so the concept would be told it was noise before it shipped. |
 | **W6** | Venue accreditation supervisor | The barrier. The second consumer of every change, and the one currently working from a stale list. |
 
@@ -82,7 +82,7 @@ Ordered. Each is a build instruction, not a suggestion.
 
 ## 7. Conclusion, limits and next steps
 
-This mandate produced a defensible concept. It did not produce a validated one, and the difference is not a technicality. Every participant was authored, every vote was priced by the person who cast it, and the disagreements staged here are disagreements one person already knew about. A real workshop's value is the sentence nobody planned for; that sentence is the one thing a simulation cannot generate, because generating it would require having already thought of it.
+This mandate produced a defensible concept. It did not produce a verified one, and the difference is not a technicality. Every participant was authored, every vote was priced by the person who cast it, and the disagreements staged here are disagreements one person already knew about. A real workshop's value is the sentence nobody planned for; that sentence is the one thing a simulation cannot generate, because generating it would require having already thought of it.
 
 **What `03-ui-prototyping` inherits:** the concept and its name, three core interactions described as behaviour, a principle check stating what the concept must never do, three boundary edges where users will expect more than it delivers, and six open questions. It inherits no screen, flow, component, label, information architecture or visual decision — all of those are its own to make, and the concept was deliberately held short of them so they would still be decisions.
 

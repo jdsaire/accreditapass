@@ -1,7 +1,7 @@
 # 09 — Design Addendum
 
 **Status:** Final — approved and injected at v11, 16 Aug 2026. First file of Run 4D, the design addendum dossier.
-**Authority:** `P-PROTOTYPE_FIFA_Run4-Scope-PATCH_v1.md` §3 (design authority and provenance limit),
+**Authority:** `P-PROTOTYPE_Run4-Scope-PATCH_v1.md` §3 (design authority and provenance limit),
 §2 (R2, R3 — the reversals this file grounds), §5.1–§5.3 context.
 **Relationship to the frozen gate files.** This file does not edit `03_UI-DECISIONS.md`. Every
 place below that supersedes something §3.2 or the Dark/light mode section decided says so by
@@ -17,11 +17,11 @@ reader to hold two files open. The reversal itself, formally, is recorded in
 ## 1. Design authority and its provenance limit — stated once, applied throughout
 
 **Apple Human Interface Guidelines** governs layout, component behaviour, disclosure patterns, the
-light/dark switch, and the left-panel navigation model this file specifies below. **FIFA's visual
-language** (`fifa.com`) is inspired-by only — never a source of assets, never a source of copy.
+light/dark switch, and the left-panel navigation model this file specifies below. **the governing body's visual
+language** (`the reference tournament portal`) is inspired-by only — never a source of assets, never a source of copy.
 
 **This is applied from general knowledge of Apple's published principles, not from a retrieved
-primary source.** `P-PROTOTYPE_FIFA_Run4-Scope-PATCH_v1.md` §3 records that
+primary source.** `P-PROTOTYPE_Run4-Scope-PATCH_v1.md` §3 records that
 `developer.apple.com/design/` and its sibling paths were fetched on 15 Aug 2026 and each returned a
 JavaScript-gated shell with no body content — the HIG renders client-side and was closed to
 retrieval at every depth tried. That attempt is settled; this dossier does not repeat it.
@@ -37,7 +37,7 @@ retrieved specification.** It is a reference for best practice, not a compliance
 project is being audited against, and nothing below should be read as claiming otherwise.
 
 **IP disclosure, stated in this project's own words.** *Inspired-by* was chosen deliberately to
-avoid infringing copyright and trademark. No FIFA logo, mark, typeface licence, or brand asset is
+avoid infringing copyright and trademark. No the governing body logo, mark, typeface licence, or brand asset is
 reproduced anywhere in this addendum or in what it specifies. No Apple asset — icon, glyph, San
 Francisco font file, or trademarked component name — is reproduced either; where this file borrows
 an interaction pattern (a disclosure triangle, a settings-style list) it describes the *behaviour*,

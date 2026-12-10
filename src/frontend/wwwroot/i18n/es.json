@@ -137,8 +137,8 @@
     "landing.title": "Entérate de lo que cambió en tu acceso antes de que te lo nieguen",
     "landing.lede": "Un acompañante para periodistas que cubren el Mundial 2026. Muestra qué permite ahora tu acreditación, qué ha cambiado en ella y el motivo asociado a cada cambio, para que lo sepas por esta pantalla y no porque te rechacen en una barrera.",
     "landing.cta": "Reservar instalación de partido",
-    "landing.disclosureStrong": "Esto es una demostración de portafolio, no un producto de la FIFA.",
-    "landing.disclosureBody": "No está afiliado a la FIFA, ni cuenta con su respaldo, ni tiene relación con ella. Todos los registros, titulares y decisiones son simulados. El calendario de partidos es real; nada más lo es.",
+    "landing.disclosureStrong": "Esto es una demostración de portafolio, no un producto oficial del torneo.",
+    "landing.disclosureBody": "No está afiliado a ningún organismo rector del torneo, ni cuenta con su respaldo, ni tiene relación con él. Todos los registros, titulares y decisiones son simulados. El calendario de partidos es real; nada más lo es.",
     "landing.signedOutStrong": "Has cerrado sesión.",
     "landing.signedOutBody": "La sesión simulada ha terminado. Volver a iniciar sesión, con cualquiera de los dos titulares, inicia una nueva.",
     "signIn.title": "Iniciar sesión",
@@ -342,7 +342,7 @@
     "help.contact.officerBody": "— para cualquier cosa sobre cupos, asignación o cuál de tus colegas ocupa cada plaza.",
     "help.contact.centreStrong": "El centro de acreditaciones de la ciudad sede",
     "help.contact.centreBody": "— para una acreditación que no se lee, un pase perdido o una discrepancia en una barrera.",
-    "help.contact.fifaStrong": "FIFA Event Media Operations",
+    "help.contact.fifaStrong": "Tournament Media Operations",
     "help.contact.fifaBody": "— para una decisión que creas que se registró contra la persona equivocada o el partido equivocado.",
     "help.contact.mocked": "Las vías de contacto se describen aquí en términos generales. Esta versión de la aplicación es una demostración y no incluye datos de contacto reales ni integraciones."
   }

@@ -19,7 +19,7 @@ Carried verbatim from `01-design-research` archetypes via `02-ideation/01_WORKSH
 | **W1** | Football reporter, mid-size national daily — the Amina archetype | Her own entitlement, which a federation she does not work for can change mid-tournament |
 | **W2** | Freelance reporter, no fixed outlet | Explanation and recourse. The weakest appeal path in the evidence base (D5 #11); the person Principle 3 exists for |
 | **W3** | Media officer, Member Association | The distribution layer she administers but did not set; absorbs anger for decisions taken above her |
-| **W4** | FIFA Event Media Operations, accreditation | What the system emits and must answer for — he owns the state changes |
+| **W4** | Tournament Event Media Operations, accreditation | What the system emits and must answer for — he owns the state changes |
 | **W5** | Crew coordinator, rights-holding broadcaster — the Tomás archetype | **The dissenter.** 40–120 credentials, a named contact, and a spreadsheet that already works |
 | **W6** | Venue accreditation supervisor, host city | The barrier, worked from a list that is stale by the time it matters |
 
@@ -40,7 +40,7 @@ Twenty-two cards. Every card traces to the concept, the three interactions, or a
 | C03 | Access request form | Existing app surface (`/register/{id}`) `[SOURCED]` |
 | C04 | Request-submitted confirmation | Existing app surface (badge) `[SOURCED]` |
 | C05 | Per-match request count | Existing app surface `[SOURCED]` |
-| C06 | Sign-in form | `P-PROTOTYPE_FIFA_Run4-Scope.md` §5 `[SOURCED]` |
+| C06 | Sign-in form | `P-PROTOTYPE_Run4-Scope.md` §5 `[SOURCED]` |
 | C07 | What changed | `05_CONCEPT.md` §1 `[SOURCED]` |
 | C08 | Why it changed (reason) | §3 Principle 2; `06_HANDOFF.md` §6 rec 3 `[SOURCED]` |
 | C09 | What you can do now (next step) | §3 Principle 2; rec 3 `[SOURCED]` |

@@ -78,7 +78,7 @@ scores Adequate rather than Weak, and exactly why it doesn't reach Strong.
 Task 3 completes in one screen-load with zero interaction — the scenario's entire point.
 Task 2 completes in one screen-load, optionally one navigation to the dependency fixture (Attempt
 2) — and the flowchart's own "no" branch (read from the record alone) is equally valid and equally
-fast. No attempt across all six required more than one navigation beyond the entry screen.
+quick. No attempt across all six required more than one navigation beyond the entry screen.
 
 **Structural confirmation:** `00`'s two named efficiency costs are both independently closed —
 search/filter/pagination now exist (`05_FINDINGS-REGISTER.md`, UX-MAJ-08 Fixed) and the ~250

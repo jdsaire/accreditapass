@@ -3,7 +3,7 @@
 **Repo path:** `ux-ui/04-evaluation/00-scope.md`
 **Precedent:** `ux-ui/03-ui-prototyping/00_SCOPE.md` (gate process); `ux-ui/00-initial-evaluation/`
 (file shape and naming)
-**Mandate source:** `P-EVALUATION_FIFA_Run04-Scope.md` — §3 supplies the contract below, §4 the gate
+**Mandate source:** `P-EVALUATION_Run04-Scope.md` — §3 supplies the contract below, §4 the gate
 structure, §6 the baseline-comparison requirement
 **Audited build:** `main` @ `b37066d` — verified live at this gate, not carried from the mandate
 
@@ -59,7 +59,7 @@ Binding without re-derivation. Source cited for each; nothing here is this manda
 |---|---|---|
 | 1 | **The three tasks are frozen.** This mandate scores them; it does not rewrite them. A task whose flowchart no longer matches the shipped build is a **finding**, not licence to redraw the flowchart | `03-ui-prototyping/04_TASKS-AND-SCENARIOS.md` §3–§5 |
 | 2 | **No task exists for Tomás, and none is invented.** Every task he would actually perform is a bulk task this app does not offer. 4E's two-record demonstration permits an *unscored observation*, not a seventh task | `04_TASKS-AND-SCENARIOS.md` §1; mandate §3, §4 Gate 2 |
-| 3 | **W1 and W2 run the tasks — six attempts total.** Only they are marked as end users of a journalist-facing surface; W3, W4, W6 are federation-, FIFA- and venue-side roles with no reason to hold this app's sign-in | `02-ideation/01_WORKSHOP-PROTOCOL.md` §1 |
+| 3 | **W1 and W2 run the tasks — six attempts total.** Only they are marked as end users of a journalist-facing surface; W3, W4, W6 are federation-, the governing body- and venue-side roles with no reason to hold this app's sign-in | `02-ideation/01_WORKSHOP-PROTOCOL.md` §1 |
 | 4 | **No new personas.** Standing rule across `01`–`03`; not touched to reach a rounder number | `01-design-research/05_ARTIFACTS.md`; `03/00_SCOPE.md` |
 | 5 | **Nielsen's 10 + WCAG 2.2 AA**, the same set and the same AA floor `00` used — not re-selected, not re-argued, so Gate 3 and Gate 4 are comparable to `00` | `00-initial-evaluation/heuristic-evaluation.md`, `accessibility-audit.md` |
 | 6 | **Build for Amina; every decision must survive Tomás.** The evaluation lens, not just the build's | `01-design-research/05_ARTIFACTS.md` |
@@ -150,7 +150,7 @@ capstone to accredited product — but ceases to be *the* baseline the moment `0
 better reference is available.
 
 **7.5 — A count that did not survive re-verification, corrected here and carried forward.**
-`P-EVALUATION_FIFA_Run04-Scope.md` §6's comparison table cites "Nielsen principles failing: 6 of 10."
+`P-EVALUATION_Run04-Scope.md` §6's comparison table cites "Nielsen principles failing: 6 of 10."
 The live file does not support that number. `00-initial-evaluation/heuristic-evaluation.md`'s own
 at-a-glance table records:
 
@@ -215,13 +215,13 @@ apply it. `00-scope.md` does not carry it: everything above is a verified read o
 
 ## 9. Model, recorded as a deviation from a deviation
 
-`P-EVALUATION_FIFA_Run04-Scope.md` §7.4 specifies **Sonnet 5 High Effort at every stage**, itself an
-explicit override of this project's standing rule (Opus for code-intensive runs, Sonnet for dossier
-authoring). **This gate was authored on Opus 5 High Effort instead**, at the principal's instruction,
+`P-EVALUATION_Run04-Scope.md` §7.4 specifies **standard dossier effort at every stage**, itself an
+explicit override of this project's standing rule (extended reasoning for code-intensive runs, standard tier for dossier
+authoring). **This gate was authored on extended reasoning effort instead**, at the principal's instruction,
 to give the gated pipeline the most solid foundation available at its first file.
 
 This is a second-order deviation and is recorded as one. It does not silently reset §7.4: the model
-for Gates 1–8, for the `/cc-deploy-prompts` authoring, and for the CC execution remains **Sonnet 5
+for Gates 1–8, for the the build prompt workflow authoring, and for build execution remains **standard model 5
 High Effort** unless changed by the same explicit instruction. Named rather than smoothed over, in
 the register `12_DECISION-REVERSALS.md` established for this project.
 

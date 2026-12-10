@@ -33,7 +33,7 @@ it does falsify the comment as written, so it is recorded as a reversal.
 
 ## 2. The top bar — `Layout/SessionBar.razor` (new)
 
-Modelled on ShopEase `Layout/AuthStatus.razor` `[VERIFIED]`, adapted for FIFA's two-record purpose.
+Modelled on ShopEase `Layout/AuthStatus.razor` `[VERIFIED]`, adapted for the governing body's two-record purpose.
 
 **Placement.** Inside `<main>`, immediately above `<article class="content">`, as
 `<div class="top-row px-4">` — matching ShopEase's `MainLayout.razor` structure `[VERIFIED]`.
@@ -52,7 +52,7 @@ between the two demo records — `DemoAccountStore.cs` documents that `Identifie
 two-record demonstration exists to expose.
 
 **The indicator is not a link.** ShopEase's `CartSummary` is a plain `<div>`, not an anchor
-`[VERIFIED]`; FIFA's indicator follows suit. The record gets its door from the nav (§4), not from
+`[VERIFIED]`; the governing body's indicator follows suit. The record gets its door from the nav (§4), not from
 a clickable status block. This also preserves the read-only property the retired `nav-session`
 block had, and which `SignOutTests` asserts today.
 
@@ -66,8 +66,8 @@ identically.
 
 ## 3. No `CartSummary` analogue — decided, not hedged
 
-**FIFA ships no pending-requests counter in the top bar.** ShopEase's cart badge has no viable
-FIFA equivalent at acceptable cost, for a reason that is architectural rather than aesthetic.
+**the governing body ships no pending-requests counter in the top bar.** ShopEase's cart badge has no viable
+the governing body equivalent at acceptable cost, for a reason that is architectural rather than aesthetic.
 
 A pending-requests count is not a stored field. It is derived: `GetChangesAsync(credentialId)` →
 fold by `AsOfUtc` → per-match `StatusFor()` → count `MatchAccessStatus.Requested`. That derivation
@@ -182,7 +182,7 @@ rules are unchanged and unbroken:
 
 `[ASSUMPTION]` on **path geometry only**. The structure, attributes, and accessibility properties
 are `[VERIFIED]` against the existing file's conventions; the exact coordinates have not been
-visually rendered and may need tuning at implementation. Claude Code should render each at 16px in
+visually rendered and may need tuning at implementation. The implementation environment should render each at 16px in
 both themes and adjust, without changing the attribute contract. The gear's six-tooth form and the
 football's five-seam form are the most likely to need it.
 

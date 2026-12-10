@@ -16,10 +16,10 @@
 | Field | Content |
 |---|---|
 | **Role** | Football reporter, mid-size national daily. Files 1–2 pieces per matchday, covers her national team plus regional interest matches. |
-| **Track** | Member Association quota → control key → Media Hub. No direct FIFA relationship. |
+| **Track** | Member Association quota → control key → Media Hub. No direct the governing body relationship. |
 | **Goals** | Be in the building for every match her team plays; get mixed-zone quotes nobody else has; keep filing after her team goes out, because her editor still wants tournament coverage. |
 | **Context of use** | Applies from her newsroom months ahead. During the tournament she works from press centres, hotel lobbies, airports and coaches between host cities. Checks status between filing deadlines, not at leisure. |
-| **Constraints** | Her access is set by a federation she does not work for and cannot influence. Her budget is booked before her access is confirmed. Her plans change when the team loses. She has no named contact at FIFA. |
+| **Constraints** | Her access is set by a federation she does not work for and cannot influence. Her budget is booked before her access is confirmed. Her plans change when the team loses. She has no named contact at the governing body. |
 | **Technical environment** | Personal phone as primary device, laptop for filing. Roaming data across three countries, unreliable in venues. Uses the app because she has to, not because she likes it. |
 | **Quote** | *"Tell me when something about my status changes. Don't make me discover it by trying to do something and failing."* (P01) |
 | **Abandons when** | The app becomes a place she checks and learns nothing. If status is stale or absent twice in a row, she reverts to WhatsApp groups and phoning her federation contact — and does not come back. |
@@ -30,7 +30,7 @@
 | Field | Content |
 |---|---|
 | **Role** | Accreditation and logistics coordinator for a rights-holding broadcaster. Manages credentials for 40–120 people: camera, sound, producers, on-air talent, technicians. |
-| **Track** | FIFA Media Partnerships — parallel to and siloed from the Media Hub. Has a named contact and uses them. |
+| **Track** | Tournament Media Partnerships — parallel to and siloed from the Media Hub. Has a named contact and uses them. |
 | **Goals** | Every crew member holds the right zone access on the right day; no one is stopped at a barrier; reassignments propagate before they matter; equipment clears customs in three jurisdictions. |
 | **Context of use** | Operations room or IBC, dual monitors, working a spreadsheet that is the real source of truth. Reassigns people daily as the schedule and story priorities shift. |
 | **Constraints** | Contractual obligations to deliver coverage; his failures are broadcast failures. Manages people across time zones who each have individual visa and customs status. Cannot see into vetting or consular decisions any more than Amina can. |
@@ -75,23 +75,23 @@ Amina is approved. Her visa arrives late and single-entry; nobody flags what tha
 
 **Why there is no separate Journey Map:** the emotional trajectory is carried as a column in this blueprint, so a standalone journey map would restate the same sequence with less operational detail. The omission is a decision, not an oversight.
 
-**ZV** = FIFA currently has zero visibility into this step.
+**ZV** = the governing body currently has zero visibility into this step.
 
 | Stage | User actions | Emotional trajectory | Frontstage | Backstage | Support processes | Evidence | Failure point | Wait state |
 |---|---|---|---|---|---|---|---|---|
-| **1. Quota allocation** | None — she is not a party to it | Unaware | Nothing shown to her | FIFA sets per-MA quota by participation and qualification | Quota Management System | None visible to applicant | Allocation logic opaque; perceived inequity | Indefinite; she doesn't know it's happening |
-| **2. Control key distribution** | Waits; chases federation | Anxiety, dependence | Email or message from federation, if any | MA media department distributes keys at its own pace **ZV** | MA internal process, no FIFA oversight | The key itself | Slow or uneven distribution; freelancers may get none | Days to months, unbounded |
-| **3. Media Hub account** | Registers, awaits approval | Mild friction | Account status | FIFA account approval queue | Media Hub | Approved account | Approval lag; account non-transferable | Days |
+| **1. Quota allocation** | None — she is not a party to it | Unaware | Nothing shown to her | the governing body sets per-MA quota by participation and qualification | Quota Management System | None visible to applicant | Allocation logic opaque; perceived inequity | Indefinite; she doesn't know it's happening |
+| **2. Control key distribution** | Waits; chases federation | Anxiety, dependence | Email or message from federation, if any | MA media department distributes keys at its own pace **ZV** | MA internal process, no the governing body oversight | The key itself | Slow or uneven distribution; freelancers may get none | Days to months, unbounded |
+| **3. Media Hub account** | Registers, awaits approval | Mild friction | Account status | the governing body account approval queue | Media Hub | Approved account | Approval lag; account non-transferable | Days |
 | **4. Application** | Completes form with key | Relief at having acted | Submission confirmation | Application enters review | Media Hub form | Submission receipt | Conflicting published deadlines | — |
-| **5. Security vetting** | Nothing. Cannot see or influence | Uncertainty → suspicion | **Nothing shown** | National authorities screen applicants **ZV** | Non-FIFA government systems | None | Opaque; no appeal route; no reason on refusal | Weeks — the longest silence in the service |
-| **6. Confirmation / refusal** | Receives outcome | Relief or a closed door | Approval or refusal message | FIFA issues decision | Media Hub notification | Approval letter | Refusal carries no reason and no exit (T1) | — |
+| **5. Security vetting** | Nothing. Cannot see or influence | Uncertainty → suspicion | **Nothing shown** | National authorities screen applicants **ZV** | External government systems | None | Opaque; no appeal route; no reason on refusal | Weeks — the longest silence in the service |
+| **6. Confirmation / refusal** | Receives outcome | Relief or a closed door | Approval or refusal message | the governing body issues decision | Media Hub notification | Approval letter | Refusal carries no reason and no exit (T1) | — |
 | **7. Visa / entry permit** | Applies separately, alone | Stress; cost exposure | Consular process, outside the platform | Host-state consulates decide **ZV** | Consular systems | Visa | Denial or single-entry after approval; incompatible with cross-border fixtures | Weeks, compressed by late confirmation |
 | **8. Card collection** | Attends collection point | Procedural | Accreditation centre desk | Card production and passport validation | Accreditation centre | Physical card + bib | Locations and validation steps undisclosed **[ASSUMPTION]** | Queue |
-| **9. Media ticket request** | Requests one per matchday | Routine, then contested | App request screen | Allocation against remaining quota | Media Hub / FIFA Media App | Match ticket | One-per-day cap; oversubscription | Hours |
+| **9. Media ticket request** | Requests one per matchday | Routine, then contested | App request screen | Allocation against remaining quota | Media Hub / Tournament Media App | Match ticket | One-per-day cap; oversubscription | Hours |
 | **10. Mid-tournament reallocation** | Attempts a request; it fails | Confusion → anger | **Nothing — no notice precedes the change** | Quota recalculated on elimination **ZV** | QMS ↔ MA | None | Discovery-by-failure (T2); learned via peers | Change is live before she knows |
 | **11. Matchday access** | Presents card at gate | Confidence → possible humiliation | Turnstile, security staff | Venue access lists, biometrics | Venue systems | Scan result | Two-token confusion (T3); gate list stale vs app state (P05) | 0–20 min at the barrier |
 
-**Zero-visibility summary:** stages 2, 5, 7 and 10. FIFA cannot see federation key distribution, national security vetting, consular decisions, or the moment an applicant discovers her own reallocation. Three of the four are outside FIFA's authority; **stage 10 is the one FIFA both causes and fails to communicate** — which is why it is the highest-value target in this repo.
+**Zero-visibility summary:** stages 2, 5, 7 and 10. the governing body cannot see federation key distribution, national security vetting, consular decisions, or the moment an applicant discovers her own reallocation. Three of the four are outside the governing body's authority; **stage 10 is the one the governing body both causes and fails to communicate** — which is why it is the highest-value target in this repo.
 
 ---
 

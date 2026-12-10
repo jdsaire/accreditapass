@@ -36,7 +36,7 @@
 | `src/FifaPressApp/wwwroot/css/app.css` | Colour literals → tokens; both themes; `#blazor-error-ui` `color-scheme: light only` **removed**; corrected success value | `03_UI-DECISIONS.md` §1, §2 |
 | `src/FifaPressApp/Layout/MainLayout.razor` | Add the theme-trigger strip above `main` | §3.2 |
 | `src/FifaPressApp/Layout/MainLayout.razor.css` | Strip styling; sidebar gradient → themed tokens | §2.1 |
-| `src/FifaPressApp/Layout/NavMenu.razor` | Brand string `EventEase` → `FIFA Press App` (line 3); nav items → My Access / Matches / Help | §4; `02_INFORMATION-ARCHITECTURE.md` §6 |
+| `src/FifaPressApp/Layout/NavMenu.razor` | Brand string `EventEase` → `AccreditaPass` (line 3); nav items → My Access / Matches / Help | §4; `02_INFORMATION-ARCHITECTURE.md` §6 |
 | `src/FifaPressApp/Layout/NavMenu.razor.css` | Nav colours → tokens; scaffold icon classes replaced or removed | §2.1, §0.3 |
 | `src/FifaPressApp/wwwroot/index.html` | `<title>` (line 8) and `<meta name="description">` (line 7) — both currently read `EventEase` | §4 |
 | `src/FifaPressApp/Pages/EventList.razor` | Route `/` → `/matches`; becomes the supporting Matches surface | `05_SCREENS.md` §5.1 |

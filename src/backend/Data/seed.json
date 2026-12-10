@@ -227,9 +227,9 @@
         "pt": "O operador do estádio refez a alocação das plataformas após uma inspeção estrutural, e o plano revisto tem menos posições do que aquele com que o seu pacote foi emitido."
       },
       "nextStep": {
-        "en": "Ask your FIFA Media Partnerships contact to place your platform position on the revised allocation before the fixture.",
-        "es": "Pide a tu contacto de FIFA Media Partnerships que incluya tu posición en la asignación revisada antes del partido.",
-        "pt": "Peça ao seu contacto da FIFA Media Partnerships para incluir a sua posição na alocação revista antes do jogo."
+        "en": "Ask your Tournament Media Partnerships contact to place your platform position on the revised allocation before the fixture.",
+        "es": "Pide a tu contacto de Tournament Media Partnerships que incluya tu posición en la asignación revisada antes del partido.",
+        "pt": "Peça ao seu contacto da Tournament Media Partnerships para incluir a sua posição na alocação revista antes do jogo."
       },
       "nextStepIsActionable": true,
       "decidedBy": null,
@@ -255,9 +255,9 @@
         "pt": "A alocação da sua organização para os quartos de final é definida por quais seleções permanecem dentro do seu território de direitos. A alocação reduz-se assim que esse jogo o resolver."
       },
       "nextStep": {
-        "en": "Your FIFA Media Partnerships contact will confirm the position either way once the fixture is played. Nothing needs to be re-applied for.",
-        "es": "Tu contacto de FIFA Media Partnerships confirmará la posición en cualquiera de los dos casos, una vez jugado el partido. No hay que volver a solicitar nada.",
-        "pt": "O seu contacto da FIFA Media Partnerships confirmará a posição em qualquer dos casos, depois de o jogo ser disputado. Não é preciso voltar a candidatar-se a nada."
+        "en": "Your Tournament Media Partnerships contact will confirm the position either way once the fixture is played. Nothing needs to be re-applied for.",
+        "es": "Tu contacto de Tournament Media Partnerships confirmará la posición en cualquiera de los dos casos, una vez jugado el partido. No hay que volver a solicitar nada.",
+        "pt": "O seu contacto da Tournament Media Partnerships confirmará a posição em qualquer dos casos, depois de o jogo ser disputado. Não é preciso voltar a candidatar-se a nada."
       },
       "nextStepIsActionable": true,
       "decidedBy": null,

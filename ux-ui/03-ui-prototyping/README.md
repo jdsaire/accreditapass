@@ -7,7 +7,7 @@ and scenarios, full screen specifications, a data and context model, and a build
 agent can execute without re-deriving anything. No code is written here. Start with
 [`00_SCOPE.md`](00_SCOPE.md) for what this mandate can and cannot establish, and
 [`08_LIMITATIONS.md`](08_LIMITATIONS.md) for the full methodological defence of that boundary —
-this folder produces a design position, not a validated one, and that file states plainly what was
+this folder produces a design position, not a verified one, and that file states plainly what was
 simulated and what was not.
 
 ---
@@ -44,7 +44,7 @@ three principal-gated resolutions closed; see each file's own status line.
 ## Relationship to its sibling folders
 
 [`../00-initial-evaluation/`](../00-initial-evaluation/) audited the app that already existed in
-this repo before the FIFA Press App reframing. [`../01-design-research/`](../01-design-research/)
+this repo before the AccreditaPass reframing. [`../01-design-research/`](../01-design-research/)
 produced the evidence base and the one design question later mandates build on.
 [`../02-ideation/`](../02-ideation/) turned that question into the Access Record concept. This
 folder does none of those: it takes an already-approved concept and specifies the interface that

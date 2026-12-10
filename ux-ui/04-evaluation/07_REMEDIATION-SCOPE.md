@@ -3,7 +3,7 @@
 **Repo path:** `ux-ui/04-evaluation/07_REMEDIATION-SCOPE.md`
 **Direct continuation of:** `00-initial-evaluation/remediation-scope.md` — same two-constraint
 discipline, this run's own constraints in place of `00`'s
-**This table is what the CC prompt (step 2, `/cc-deploy-prompts`) is authored from.** Nothing in
+**This table is what the CC prompt (step 2, the build prompt workflow) is authored from.** Nothing in
 that prompt should assert a fix this file does not already specify.
 
 ---

@@ -27,10 +27,10 @@ the way.
 ## Relationship to its sibling folders
 
 [`../00-initial-evaluation/`](../00-initial-evaluation/) audited the app that already existed in
-this repo before the FIFA Press App reframing — a usability and accessibility pass on working
+this repo before the AccreditaPass reframing — a usability and accessibility pass on working
 software. [`../01-design-research/`](../01-design-research/) produced the evidence base this folder
 builds on and the one design question it hands off unanswered. This folder does neither: it does
 not audit an app and it does not gather evidence. It takes an already-chosen question and an
-already-gathered evidence base and turns them into one defensible, unvalidated concept — concept,
+already-gathered evidence base and turns them into one defensible, untested concept — concept,
 not evidence, and not interface. `03-ui-prototyping`, not yet begun, is where that concept becomes
 screens.

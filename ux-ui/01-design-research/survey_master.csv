@@ -13,7 +13,7 @@ R10,freelance,CAF,individual,freelance_photographer,8,No,Read it closely,3-5 tim
 R11,freelance,AFC,individual,freelance_reporter,3,Not sure,Didn't read it,6 or more,1-2 months,Never,a_speed_no_reason,a_generic_message,No,Hasn't happened to me,Any time before my next match,3,2
 R12,freelance,CONCACAF,individual,freelance_producer,1,No,Didn't read it,6 or more,Never got a clear final answer,Never,b_reason_with_delay,d_full_decision_record,Yes,Never told officially,Within minutes,1,2
 R13,freelance,CONMEBOL,individual,freelance_reporter,5,Yes,Read most of it,1-2 times,2-4 weeks,Sometimes,b_reason_with_delay,c_full_context,Yes,Colleague told me,Same day,3,3
-R14,freelance,UEFA,individual,freelance_photographer,12,Yes,Read it closely,Not once,Under 2 weeks,Always,b_reason_with_delay,b_quota_stated,No,Hasn't happened to me,It doesn't need to be fast only clear,5,5
+R14,freelance,UEFA,individual,freelance_photographer,12,Yes,Read it closely,Not once,Under 2 weeks,Always,b_reason_with_delay,b_quota_stated,No,Hasn't happened to me,It doesn't need to be quick only clear,5,5
 R15,large_broadcaster,UEFA,large,crew_coordinator,9,Yes,Read it closely,1-2 times,Under 2 weeks,Often,b_reason_with_delay,c_full_context,Yes,Official message,Within 24 hours,4,3
 R16,large_broadcaster,CONMEBOL,large,producer,11,No,Read most of it,3-5 times,2-4 weeks,Sometimes,b_reason_with_delay,c_full_context,Yes,Federation told me,Same day,3,3
 R17,large_broadcaster,AFC,large,crew_coordinator,6,Yes,Read most of it,1-2 times,1-2 months,Often,a_speed_no_reason,a_generic_message,Yes,Official message,Within minutes,4,4

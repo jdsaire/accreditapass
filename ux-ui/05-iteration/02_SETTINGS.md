@@ -119,8 +119,8 @@ reversal; the same doctrine, correctly applied to the component it actually fits
 
 ## 3. Settings — full screen assembly
 
-Route: `/settings`. Public (§0). Structure, adapted from Claude Desktop Settings → General per the
-source annotation's reference register, flattened to FIFA's actual field set:
+Route: `/settings`. Public (§0). Structure, adapted from Desktop Settings → General per the
+source annotation's reference register, flattened to the governing body's actual field set:
 
 ```
 Settings

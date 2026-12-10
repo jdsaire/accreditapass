@@ -55,7 +55,7 @@ public class LandingTests
     }
 
     [Fact]
-    public void TheLandingSaysItIsADemonstrationAndNotAFifaProduct()
+    public void TheLandingSaysItIsADemonstrationAndNotAnOfficialProduct()
     {
         // 10 §6.2's second item, and 09 §1's disclosure carried onto the front
         // door where it does the most work.
@@ -63,7 +63,7 @@ public class LandingTests
 
         var notice = context.Render<Landing>().Find(".landing__disclosure");
 
-        Assert.Contains("not a FIFA product", notice.TextContent, StringComparison.OrdinalIgnoreCase);
+        Assert.Contains("not an official tournament product", notice.TextContent, StringComparison.OrdinalIgnoreCase);
         Assert.Contains("not affiliated", notice.TextContent, StringComparison.OrdinalIgnoreCase);
         Assert.Contains("simulated", notice.TextContent, StringComparison.OrdinalIgnoreCase);
     }

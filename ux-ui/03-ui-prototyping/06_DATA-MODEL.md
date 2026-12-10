@@ -163,7 +163,7 @@ Only the provider implementation. The interface, the entities, the ordering rule
 
 ## 6. Mocked versus real — every value labelled
 
-A demo that quietly implies a live FIFA integration is a lie by interface.
+A demo that quietly implies a live the governing body integration is a lie by interface.
 
 | Data | Status in 4B | What a real system would do |
 |---|---|---|
@@ -171,7 +171,7 @@ A demo that quietly implies a live FIFA integration is a lie by interface.
 | `TimeZoneLabel` | **Mocked** — city→zone lookup the app supplies | Carried on the fixture record |
 | Match outcomes / elimination | **Mocked inference** (§4.2) | Received from a results feed |
 | `AsOfUtc` | **Simulation device** | Real clock |
-| Accreditation record, holder, outlet | **Mocked** | FIFA Media Hub |
+| Accreditation record, holder, outlet | **Mocked** | Tournament Media Hub |
 | All `Change` records | **Mocked** | Emitted by the accreditation system at the moment state moves |
 | Track and `HasNamedContact` | **Mocked** | Accreditation system |
 | Quota figures | **Absent, deliberately** | Quota Management System — and out of scope regardless (`05_CONCEPT.md` §5) |

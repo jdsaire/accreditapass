@@ -24,7 +24,7 @@ That is the full chain: public documents → a simulated research pass → a sim
 
 | Decision | Rationale |
 |---|---|
-| **One inherited How Might We, not reopened** | Ideation that re-litigates its own brief produces a better brief and no concept. The prior mandate chose the one failure point FIFA both causes and controls; reopening it here would have discarded that reasoning to redo it worse, on no new evidence. |
+| **One inherited How Might We, not reopened** | Ideation that re-litigates its own brief produces a better brief and no concept. The prior mandate chose the one failure point the governing body both causes and controls; reopening it here would have discarded that reasoning to redo it worse, on no new evidence. |
 | **No new personas** | Amina and Tomás already exist with documented grounding. Inventing a third would have meant inventing the user whose needs happened to justify whatever the concept became. The one addition — W6, the venue supervisor — is a workshop seat for a documented failure mode, not a persona, and appears in no artifact as one. |
 | **Six simulated participants** | The course guidance sets teams of three to four, each holding an end user, a stakeholder and a third voice. Six is two such teams: the smallest roster that seats both end-user archetypes, both organisational sides, the barrier, and a dissenter. Fewer would have dropped a side of the service. More would have been more names doing the same author's thinking. |
 | **Two divergence rounds** | One structured round on known friction, one with feasibility suspended. The first is where the participants who doubt the exercise are convinced; the second is where anything unexpected can appear. Cutting either collapses the cycle into a single pass, which is a brainstorm, not a design process. |
@@ -48,7 +48,7 @@ That is the full chain: public documents → a simulated research pass → a sim
 ## 4. What this does not support
 
 - **Any claim about what real journalists would choose.** Not one preference expressed in this folder belongs to anybody.
-- **Any validated prioritisation.** The budgets, the prices, the coalitions and the two funded rounds are properties of an authored file. That ID-02 outscored ID-06 reflects a pricing decision, not a judgement about value.
+- **Any verified prioritisation.** The budgets, the prices, the coalitions and the two funded rounds are properties of an authored file. That ID-02 outscored ID-06 reflects a pricing decision, not a judgement about value.
 - **Any evidence that this is the *right* concept.** It is a defensible one. A different competent person working from the same inputs could reach a different concept and defend it equally well, and nothing here would settle the disagreement.
 - **Any claim that the divergence was rich.** The ceiling on thirty-two ideas is one author's imagination. The staged disagreement between W1 and W5 is a disagreement that author already knew about.
 - **Any assurance that the concept is buildable.** Its hardest element depends on an inter-organisational boundary nobody in this project has spoken to anyone about.

@@ -1,7 +1,7 @@
 # Design Research
 
-A simulated guerrilla UX research pass on the FIFA media-accreditation platform: what a journalist
-needs to be told, and how fast, at the moment their access falls apart after they thought it was
+A simulated guerrilla UX research pass on the governing body media-accreditation platform: what a journalist
+needs to be told, and how quick, at the moment their access falls apart after they thought it was
 already settled — a rejection, a mid-tournament reallocation, or a denial at the stadium gate.
 
 This is not an audit of the app in this repo, and it is not empirical evidence about real
@@ -38,7 +38,7 @@ those worlds might not know.
 
 [`../00-initial-evaluation/`](../00-initial-evaluation/) is a separate, earlier, unrelated mandate
 track: a usability and accessibility audit of the EventEase-era app as it existed in this repo
-before the FIFA Press App reframing. That folder asks whether the app that was built is usable.
+before the AccreditaPass reframing. That folder asks whether the app that was built is usable.
 This folder asks what a research process — run without access to real users — can responsibly say
 about what the accreditation experience should tell a journalist. Neither folder's findings extend
 into the other. The two now sit side by side under [`ux-ui/`](../README.md), which indexes every
@@ -46,7 +46,7 @@ UX dossier for this app.
 
 ## A note on two files this folder does not link
 
-The source study references `FIFA_app_P-Research.txt` and `P-Fifa-Repo-Kickoff.txt` for the
+The source study references `App_P-Research.txt` and `P-Repo-Kickoff.txt` for the
 project's original framing. Neither file exists in this repository at the time of this folder's
 addition, so no link to them is made here. This is a documented gap, not an oversight — see this
 run's Completion Report in [`handoff/v5/`](../../handoff/v5/) for the resolution.
