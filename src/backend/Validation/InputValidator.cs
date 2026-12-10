@@ -47,7 +47,7 @@ public sealed class ValidationResult
 /// </para>
 ///
 /// <para>
-/// <b>Why an enum is validated rather than parsed optimistically.</b> Parsing
+/// <b>Why an enum is checked explicitly rather than parsed optimistically.</b> Parsing
 /// an unknown track name throws, and an exception escaping to the error handler
 /// would return a 500 — "we broke" — for what is plainly a bad request. The
 /// caller's mistake must not be reported as the server's fault.

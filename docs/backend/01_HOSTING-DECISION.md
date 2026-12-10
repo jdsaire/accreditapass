@@ -7,7 +7,7 @@
 Run 4C — the backend layer — was **blocked**, on paper, before it started.
 
 The scope patch that approved SignalR for this run
-(`P-PROTOTYPE_FIFA_Run4-Scope-PATCH_v1.md`, §5.1) pointed out a problem with its
+(`P-PROTOTYPE_Run4-Scope-PATCH_v1.md`, §5.1) pointed out a problem with its
 own approval: a persistent server connection is structural to this layer, and
 GitHub Pages, where this project's frontend is deployed, serves static files
 only. It cannot run a server. The patch declared the hosting question converted
@@ -75,7 +75,7 @@ would be the first thing to change.
 
 ## The frozen brief, and why this decision is recorded here
 
-[`ux-ui/03-ui-prototyping/07_BUILD-BRIEF.md`](../ux-ui/03-ui-prototyping/07_BUILD-BRIEF.md)
+[`ux-ui/03-ui-prototyping/07_BUILD-BRIEF.md`](../../ux-ui/03-ui-prototyping/07_BUILD-BRIEF.md)
 is the build brief for run 4B — the frontend vertical slice — and its §5
 anti-scope-creep list opens with "Add a backend, API, or database." That was
 correct when written: 4B was a frontend run, and a backend appearing inside it

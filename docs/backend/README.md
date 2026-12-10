@@ -1,13 +1,13 @@
-# backend/
+# docs/backend/
 
 Plain-language documentation for the backend layer: what it does, why it is as
 small as it is, and how to run it.
 
-**This folder is documentation. The code lives in [`src/backend/`](../src/backend/).**
+**This folder is documentation. The code lives in [`src/backend/`](../../src/backend/).**
 That distinction is the single easiest thing to get wrong when you first open
-this repository, so it is worth stating twice. `backend/` is deliberately
-parallel to [`ux-ui/`](../ux-ui/README.md): `ux-ui/` documents the design of the
-frontend, and `backend/` documents the backend. Neither folder contains anything
+this repository, so it is worth stating twice. `docs/backend/` is deliberately
+parallel to [`ux-ui/`](../../ux-ui/README.md): `ux-ui/` documents the design of the
+frontend, and `docs/backend/` documents the backend. Neither folder contains anything
 that compiles.
 
 ## Start here
@@ -36,7 +36,7 @@ expiry. Anyone who can read this repository can pass the check.
 
 That is a deliberate scope decision, not an unfinished feature. This layer
 exists to demonstrate *where* an authentication check belongs in a request
-pipeline and *what* it does to a request that fails — not to secure anything.
+pipeline and *what* it does to a request that fails — not to enforce real access control.
 Every document here repeats that in the place where it matters, because a
 project that implied real security while having none would be lying about
 itself, and that is the one thing this repository has refused for fifteen runs.

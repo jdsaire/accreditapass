@@ -69,9 +69,9 @@ This project also has an ASP.NET Core Web API at [`src/backend/`](../src/backend
 dotnet run --project src/backend
 ```
 
-It listens on `http://localhost:5226` and describes its own routes at `/openapi/v1.json`. To have the app read from it instead of the mock, follow [`backend/05_RUNNING-AND-DEPLOYING.md`](../backend/05_RUNNING-AND-DEPLOYING.md), which is three short steps.
+It listens on `http://localhost:5226` and describes its own routes at `/openapi/v1.json`. To have the app read from it instead of the mock, follow [`backend/05_RUNNING-AND-DEPLOYING.md`](backend/05_RUNNING-AND-DEPLOYING.md), which is three short steps.
 
-If you want to know what difference the API actually makes, [`backend/07_BEFORE-AND-AFTER.md`](../backend/07_BEFORE-AND-AFTER.md) walks through it with commands you can paste.
+If you want to know what difference the API actually makes, [`backend/07_BEFORE-AND-AFTER.md`](backend/07_BEFORE-AND-AFTER.md) walks through it with commands you can paste.
 
 ## Running the Tests
 
@@ -92,7 +92,7 @@ dotnet test tests/backend
 
 ## What to Click Once It's Running
 
-However you got here, try this walkthrough — it exercises everything covered in [`learning-mode/`](../learning-mode/):
+However you got here, try this walkthrough covering every screen and state in the app:
 
 1. **Start at the landing page** (`/`) — what the app is, that it's a demonstration, and two ways in: sign in, or browse without an account.
 2. **Sign in as Amina** — both demo accounts are published on the sign-in screen with their passwords. Notice the field disable and the button say "Signing in…" for a moment; that's a real (simulated) write, not an instant one.

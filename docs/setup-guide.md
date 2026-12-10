@@ -33,7 +33,7 @@ This project is written in C# and runs on Blazor WebAssembly, part of Microsoft'
    ```
 3. Wait for a line like `Now listening on: http://localhost:5000` (the exact port may differ), then open that URL in your browser.
 
-You should see the Matches page with a list of mock World Cup matches. See the main [README](../README.md#how-to-use-it) for what each page does.
+You should see the Matches page with a list of mock tournament matches. See the main [README](../README.md) for what each page does.
 
 ## 5. Optional: the API
 
@@ -45,4 +45,4 @@ If you want to see it anyway, open a second terminal and run:
 dotnet run --project src/backend
 ```
 
-Then visit `http://localhost:5226/openapi/v1.json`, which lists everything the API can do. [`backend/05_RUNNING-AND-DEPLOYING.md`](../backend/05_RUNNING-AND-DEPLOYING.md) explains how to point the app at it, and [`backend/07_BEFORE-AND-AFTER.md`](../backend/07_BEFORE-AND-AFTER.md) explains what that changes.
+Then visit `http://localhost:5226/openapi/v1.json`, which lists everything the API can do. [`backend/05_RUNNING-AND-DEPLOYING.md`](backend/05_RUNNING-AND-DEPLOYING.md) explains how to point the app at it, and [`backend/07_BEFORE-AND-AFTER.md`](backend/07_BEFORE-AND-AFTER.md) explains what that changes.

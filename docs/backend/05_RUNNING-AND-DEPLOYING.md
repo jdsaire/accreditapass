@@ -3,7 +3,7 @@
 ## What you need
 
 The **.NET 10 SDK**, and nothing else. No database to install, no Docker, no
-Node. [`docs/setup-guide.md`](../docs/setup-guide.md) walks through installing
+Node. [`docs/setup-guide.md`](../setup-guide.md) walks through installing
 the SDK from scratch if you have never used .NET.
 
 ---
@@ -119,23 +119,23 @@ The reasoning behind choosing App Service free tier is in
 az login
 ```
 
-Choose a globally unique app name. `fifa-press-api` is used below; substitute
+Choose a globally unique app name. `accreditapass-api` is used below; substitute
 your own if it is taken.
 
 ### 2. Create the free-tier resources
 
 ```bash
-az group create --name fifa-press-rg --location eastus
+az group create --name accreditapass-rg --location eastus
 
 az appservice plan create \
-  --name fifa-press-plan \
-  --resource-group fifa-press-rg \
+  --name accreditapass-plan \
+  --resource-group accreditapass-rg \
   --sku F1 --is-linux
 
 az webapp create \
-  --name fifa-press-api \
-  --resource-group fifa-press-rg \
-  --plan fifa-press-plan \
+  --name accreditapass-api \
+  --resource-group accreditapass-rg \
+  --plan accreditapass-plan \
   --runtime "DOTNETCORE:10.0"
 ```
 
@@ -150,7 +150,7 @@ to slower transports without it.
 
 ```bash
 az webapp config set \
-  --name fifa-press-api --resource-group fifa-press-rg \
+  --name accreditapass-api --resource-group accreditapass-rg \
   --web-sockets-enabled true
 ```
 
@@ -167,16 +167,16 @@ dotnet publish src/backend -c Release -o ./publish-api
 cd publish-api && zip -r ../api.zip . && cd ..
 
 az webapp deploy \
-  --name fifa-press-api --resource-group fifa-press-rg \
+  --name accreditapass-api --resource-group accreditapass-rg \
   --src-path api.zip --type zip
 ```
 
 ### 6. Check it
 
 ```bash
-curl https://fifa-press-api.azurewebsites.net/
+curl https://accreditapass-api.azurewebsites.net/
 curl -H "Authorization: Bearer demo-token-2026" \
-  https://fifa-press-api.azurewebsites.net/api/accreditations
+  https://accreditapass-api.azurewebsites.net/api/accreditations
 ```
 
 The **first request after a quiet period will be slow** — several seconds. That
@@ -186,7 +186,7 @@ is the free tier starting the process back up, not a fault. See
 ### 7. Point the deployed frontend at it
 
 Edit `src/frontend/wwwroot/appsettings.json`, set `BaseUrl` to
-`https://fifa-press-api.azurewebsites.net/`, and merge to `main`. The Pages
+`https://accreditapass-api.azurewebsites.net/`, and merge to `main`. The Pages
 workflow republishes the site.
 
 **Think about whether you want this.** Once configured, the live site depends on
@@ -198,7 +198,7 @@ Either choice is defensible; the default is the one that cannot break.
 ### Tearing it down
 
 ```bash
-az group delete --name fifa-press-rg --yes
+az group delete --name accreditapass-rg --yes
 ```
 
 Removes everything created above.

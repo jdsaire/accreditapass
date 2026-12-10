@@ -36,7 +36,7 @@ reviewer can now inspect that did not exist before.**
 | **Where the record comes from** | `MockAccessDataProvider`, an in-memory list compiled into the browser bundle | An HTTP API — `GET /api/accreditations/{id}` — when one is configured; the mock otherwise |
 | **Server** | None. GitHub Pages serves static files and nothing runs | ASP.NET Core Web API, `net10.0` |
 | **HTTP surface** | None to inspect | 8 routes, 5 verbs, documented at `/openapi/v1.json` |
-| **Writing a change** | A method call inside the browser | `POST /api/accreditations/{id}/changes`, validated server-side |
+| **Writing a change** | A method call inside the browser | `POST /api/accreditations/{id}/changes`, checked server-side |
 | **Validation** | In the `Change` constructor, client-side only | Same domain rules, enforced again at the server before anything is stored |
 | **Request pipeline** | Not a concept that applied | Three middleware components in a documented order |
 | **Authentication** | None at all | A **simulated** token check returning 401 — still not security, but now visible where a real one would sit |
@@ -207,7 +207,7 @@ no ORM, no real authentication, no repository pattern, no containers, no
 versioning. All of that was ruled out before a line was written.
 
 The reason is that this layer is a demonstration of *foundational* backend
-understanding, and the fastest way to make such a demonstration untrustworthy is
+understanding, and the quickest way to make such a demonstration untrustworthy is
 to fill it with architecture the author cannot account for. A small API that is
 completely explainable — where every file has a reason and every shortcut is
 labelled — says more than a large one assembled from patterns.

@@ -24,13 +24,13 @@ So the folders are now named for what they are.
 | `src/interop/` | `src/interop/` | The TypeScript interop toolchain. Unmoved; only its output path changed. |
 | `tests/FifaPressApp.Tests/` | **`tests/frontend/`** | The bUnit and xUnit suite for the app. Moved. |
 | — | **`tests/backend/`** | Tests for the API. New. |
-| — | **`backend/`** | This folder. Documentation, not code. |
+| — | **`docs/backend/`** | This folder (relocated from `backend/`). Documentation, not code. |
 
 ### The two that get confused
 
-**`backend/` is documentation. `src/backend/` is code.** Nothing in `backend/`
-compiles or runs; it is prose, in the same spirit as `ux-ui/`, which documents
-the design of the frontend without containing any of it.
+**`docs/backend/` is documentation. `src/backend/` is code.** Nothing in
+`docs/backend/` compiles or runs; it is prose, in the same spirit as `ux-ui/`,
+which documents the design of the frontend without containing any of it.
 
 ### What did not move
 
@@ -66,32 +66,21 @@ or that a reader would *follow*.
   one that asserts the interop output path as a literal string. That assertion
   was updated to the new value rather than weakened or deleted: it was checking
   something real, and it still checks the same real thing.
-- `docs/how-to-run.md`, `docs/setup-guide.md`, `docs/grading-criteria.md` — the
-  commands a reader would type, and the source links.
+- `docs/how-to-run.md` and `docs/setup-guide.md` — the commands a reader would
+  type, and the source links.
 - The root `README.md`, `tests/README.md`, `src/interop/README.md`, and the
   moved projects' own READMEs.
-- `learning-mode/` — thirty-seven links into the app's source. These are
-  narrative documents rather than instructions, but they are actively
-  maintained, this run adds a chapter to the same series, and leaving them would
-  have broken every one of those links.
 
 ### Left alone — the historical record
 
-**`ux-ui/` and `handoff/` still say `src/FifaPressApp/`, and that is correct.**
+**`ux-ui/` still says `src/FifaPressApp/`, and that is correct.**
 
-These are frozen documents. The `ux-ui/` dossiers record design mandates as they
-were completed; the `handoff/` folders record what each run actually did, at the
-time it did it. `handoff/v7/Completion-Report-v7.md` says the app was renamed to
-`src/FifaPressApp/` because that is what happened in v7. Editing it so that it
-described v15's layout instead would make it wrong about its own run.
-
-A record that gets quietly rewritten to agree with later decisions stops being a
-record. So they were not swept, and this document is the translation table
-instead: **wherever a frozen dossier or a historical handoff report says
-`src/FifaPressApp/`, read `src/frontend/`.**
+These are design dossier records. The `ux-ui/` dossiers record design mandates
+as they were completed, so this document provides the translation table:
+**wherever a dossier says `src/FifaPressApp/`, read `src/frontend/`.**
 
 `ux-ui/03-ui-prototyping/07_BUILD-BRIEF.md` alone carries thirty-three such
-citations and is byte-identical to how it was written.
+citations of the original folder layout.
 
 ## One document that says something else worth knowing
 
@@ -106,5 +95,5 @@ there rather than inside the frozen file.
 
 Wherever you land in the new layout: the API's token check is a **simulated**
 string comparison, not authentication. `src/backend/` contains no credential
-store, no signing key, and nothing that secures anything. See
+store, no signing key, and nothing that enforces real access control. See
 [`03_MIDDLEWARE-PIPELINE.md`](03_MIDDLEWARE-PIPELINE.md).

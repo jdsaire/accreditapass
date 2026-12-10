@@ -32,7 +32,7 @@ namespace FifaPressApp.Api.Middleware;
 /// shape so the log reads uniformly: a request refused by the token check is
 /// logged by that middleware, and a request that throws is logged by the error
 /// handler, because the exception propagates straight past this one rather than
-/// returning through it. See <c>backend/03_MIDDLEWARE-PIPELINE.md</c>.
+/// returning through it. See <c>docs/backend/03_MIDDLEWARE-PIPELINE.md</c>.
 /// </para>
 /// </summary>
 public sealed class RequestLoggingMiddleware(RequestDelegate next, ILogger<RequestLoggingMiddleware> logger)
