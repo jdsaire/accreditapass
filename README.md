@@ -1,7 +1,7 @@
 # AccreditaPass: Press Accreditation & Access Change Tracker
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
-[![Release: v1.0.0](https://img.shields.io/badge/Release-v1.0.0-0E8A16.svg)](CHANGELOG.md)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-333333.svg)](LICENSE)
+[![Release: v1.0.1](https://img.shields.io/badge/Release-v1.0.1-0E8A16.svg)](CHANGELOG.md)
 [![Tests: 545 passing](https://img.shields.io/badge/Tests-545%20passing-1D76DB.svg)](.github/workflows/ci.yml)
 
 **Live Demo:** [jdsaire.github.io/accreditapass](https://jdsaire.github.io/accreditapass/) · **Architecture Brief:** [jdsaire.com/work/accreditapass](https://jdsaire.com/work/accreditapass/) · **Portfolio Hub:** [jdsaire.com](https://jdsaire.com/)
@@ -93,7 +93,7 @@ flowchart TB
 | **Client-side `MockAccessDataProvider` as shipped default (`Api.BaseUrl` empty)** | Requiring a live hosted backend for the static demo | Keeps the GitHub Pages Single-Page Application (SPA) self-contained at zero hosting cost with zero cold-start latency | Real-time SignalR push and HTTP CRUD exercises require launching `src/backend` locally and opting in via `appsettings.Development.json` |
 | **Committed TypeScript output (`src/interop/` -> `wwwroot/js/*.js`)** | Installing Node.js and compiling TypeScript during `.NET` publish and Pages CI | Eliminates Node build dependencies from `dotnet run` and `deploy-pages.yml` while keeping strict TypeScript checks | Requires running `npm run build` locally when `.ts` files change; mitigated by `InteropTests.cs` drift assertions |
 | **Custom dictionary `LocaleService` instead of .NET `CultureInfo` satellite assemblies** | Standard `.resx` localization and browser `navigator.language` detection | Blazor WASM only downloads culture data for the startup locale; custom JSON dictionaries switch EN/ES/PT immediately without reloading or dropping session state | Every UI string and month/date pattern must stay synchronized across all three JSON files, enforced by `LocaleServiceTests.cs` |
-| **Stage-1 mark hygiene in `v1.0.0`; internal `FifaPressApp` symbol rename deferred to Issue [#16](https://github.com/jdsaire/accreditapass/issues/16) (`v1.0.1`)** | Big-bang rename across 4 `.csproj` files, C#/Razor namespaces, and CSS isolation bundles during baseline release | Isolates user-visible copy, metadata, governance, and CI setup from invasive namespace churn and keeps all 545 existing tests green on first pass | Internal `.csproj` filenames (`FifaPressApp.csproj`) and `FifaPressApp.styles.css` remain until `v1.0.1` |
+| **Stage-1 mark hygiene in `v1.0.0`; internal `FifaPressApp` symbol rename deferred to Issue [#16](https://github.com/jdsaire/accreditapass/issues/16) (`v1.0.2`)** | Big-bang rename across 4 `.csproj` files, C#/Razor namespaces, and CSS isolation bundles during baseline release | Isolates user-visible copy, metadata, governance, and CI setup from invasive namespace churn and keeps all 545 existing tests green on first pass | Internal `.csproj` filenames (`FifaPressApp.csproj`) and `FifaPressApp.styles.css` remain until `v1.0.2` |
 
 ---
 
@@ -121,8 +121,8 @@ accreditapass/
 │   ├── frontend/             # 512 xUnit + bUnit tests (FifaPressApp.Tests.csproj)
 │   └── backend/              # 33 xUnit + Mvc.Testing integration tests (FifaPressApp.Api.Tests.csproj)
 ├── ux-ui/                    # 6 numbered UX research, ideation, spec, evaluation, and iteration dossiers
-├── CHANGELOG.md              # SemVer release ledger (Pre-v1.0.0 through v1.0.0)
-├── LICENSE                   # Apache License 2.0 (Copyright 2026 Juan Diego Saire)
+├── CHANGELOG.md              # SemVer release ledger (Pre-v1.0.0 through v1.0.1)
+├── LICENSE                   # All Rights Reserved (evaluation-only notice; Copyright 2026 Juan Diego Saire)
 └── README.md                 # Project architecture and verification overview
 ```
 
@@ -134,7 +134,7 @@ accreditapass/
 
 * **In-memory backend storage:** Restarting `src/backend` resets all API state to `src/backend/Data/seed.json`.
 * **Simulated schedule clock:** `MockAccessDataProvider` pins a simulated `AsOfUtc` date to demonstrate pre-kickoff team withholding deterministically.
-* **Legacy internal project filenames:** `src/frontend/FifaPressApp.csproj`, `src/backend/FifaPressApp.Api.csproj`, and `FifaPressApp.styles.css` are preserved in `v1.0.0` for release stability and tracked for alignment in Issue [#16](https://github.com/jdsaire/accreditapass/issues/16) (`v1.0.1`).
+* **Legacy internal project filenames:** `src/frontend/FifaPressApp.csproj`, `src/backend/FifaPressApp.Api.csproj`, and `FifaPressApp.styles.css` are preserved in `v1.0.0` for release stability and tracked for alignment in Issue [#16](https://github.com/jdsaire/accreditapass/issues/16) (`v1.0.2`).
 
 ---
 
@@ -165,7 +165,7 @@ Every pull request to `main` is gated by [`.github/workflows/ci.yml`](.github/wo
 
 ## 7. Roadmap & UX Documentation
 
-* **Issue [#16](https://github.com/jdsaire/accreditapass/issues/16) (`v1.0.1`, `[icebox, technical debt]`):** Align internal `.csproj` filenames, C#/Razor namespaces, and Blazor CSS-isolation bundle name with `AccreditaPass` while preserving 545/545 test parity.
+* **Issue [#16](https://github.com/jdsaire/accreditapass/issues/16) (`v1.0.2`, `[icebox, technical debt]`):** Align internal `.csproj` filenames, C#/Razor namespaces, and Blazor CSS-isolation bundle name with `AccreditaPass` while preserving 545/545 test parity.
 * **Issue [#17](https://github.com/jdsaire/accreditapass/issues/17) (`v1.1.0`, `[icebox, enhancement]`):** Add client-side offline filter export (JSON/CSV) for accreditation change logs on `/record`.
 * **Supporting dossiers:** [`docs/README.md`](docs/README.md), [`docs/backend/README.md`](docs/backend/README.md), and [`ux-ui/README.md`](ux-ui/README.md).
 
@@ -173,7 +173,7 @@ Every pull request to `main` is gated by [`.github/workflows/ci.yml`](.github/wo
 
 ## 8. License & Authorship
 
-* **License:** Licensed under the [Apache License, Version 2.0](LICENSE) (`Copyright 2026 Juan Diego Saire`).
+* **License:** [All Rights Reserved](LICENSE) (`© 2026 Juan Diego Saire`). Source code, documentation, UX/UI dossiers, and design assets may be cloned and executed locally solely for portfolio review and technical evaluation; third-party bundled libraries (including Bootstrap under MIT) remain under their respective licenses.
 * **Author:** **Juan Diego Saire, AI Product & Experience Engineer**, building in **JD·SAIRE AI LAB** (an independent product lab).
 * **Related links:** [Architecture Brief 01 (jdsaire.com)](https://jdsaire.com/work/accreditapass/) · [Portfolio Hub (jdsaire.com)](https://jdsaire.com/)
 
